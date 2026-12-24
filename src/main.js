@@ -243,7 +243,10 @@ const drawing = createDrawing(map, {
     if (polygons.length) state.deletedPolygons = [];
     render();
   },
-  onShape: layers.renderOwnLabels,
+  onShape: (polygons, openCorners) => {
+    layers.renderOwnLabels(polygons);
+    layers.renderOpenCorners(openCorners);
+  },
   onModeChange: renderDrawMode,
 });
 
