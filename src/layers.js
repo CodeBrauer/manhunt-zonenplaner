@@ -122,6 +122,13 @@ export function createLayers({
     renderOwnOutline(state.polygons);
   }
 
+  const renderOpenCorners = (corners) =>
+    mapView.setData('open-corners', {
+      type: 'Feature',
+      properties: {},
+      geometry: { type: 'MultiPoint', coordinates: corners },
+    });
+
   /** Overlapping polygons count once, so the labels add up to the area in the panel. */
   function renderOwnLabels(polygons) {
     const parts = unionPolygons(polygons)
@@ -229,6 +236,7 @@ export function createLayers({
     overlayPolygons: () => overlayFeatures().map((feature) => feature.geometry.coordinates),
     renderOverlay,
     renderOwnLabels,
+    renderOpenCorners,
     setOwnMovable(value) {
       isOwnMovable = value;
       renderOwnHandle();

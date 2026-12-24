@@ -31,14 +31,20 @@ export function createDrawing(map, { onChange, onShape, onModeChange }) {
     geometry.type === 'Polygon' && properties.mode === 'polygon';
   const isFinished = (feature) => isPolygon(feature) && !feature.properties.currentlyDrawing;
   const finishedFeatures = () => draw.getSnapshot().filter(isFinished);
+  /** The corners set so far. The last point of an open polygon only follows the mouse. */
+  function openCorners(features) {
+    const open = features.find(({ properties }) => properties.currentlyDrawing);
+    if (!open) return [];
+    return open.geometry.coordinates[0].slice(0, open.properties.committedCoordinateCount);
+  }
   /** Reports the current shapes, also in the middle of drawing or dragging. */
-  const reportShape = () =>
+  function reportShape() {
+    const features = draw.getSnapshot().filter(isPolygon);
     onShape(
-      draw
-        .getSnapshot()
-        .filter(isPolygon)
-        .map(({ geometry }) => geometry.coordinates),
+      features.map(({ geometry }) => geometry.coordinates),
+      openCorners(features),
     );
+  }
   const setMode = (mode) => {
     isRemovingCorners = mode === 'corners';
     const drawMode = isRemovingCorners ? 'static' : mode;

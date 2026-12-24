@@ -284,6 +284,7 @@ export async function createMap(container, { onBeforeRestyle, onRestyle }) {
     own: EMPTY,
     'own-labels': EMPTY,
     corners: EMPTY,
+    'open-corners': EMPTY,
     transit: EMPTY,
     places: EMPTY,
   };
@@ -332,11 +333,11 @@ export async function createMap(container, { onBeforeRestyle, onRestyle }) {
           paint: { 'text-color': OWN_COLOR, 'text-halo-color': '#fff', 'text-halo-width': 2 },
         },
       ],
-      [
+      ...['corners', 'open-corners'].map((source) => [
         {
-          id: 'corners-point',
+          id: `${source}-point`,
           type: 'circle',
-          source: 'corners',
+          source,
           paint: {
             'circle-radius': 9,
             'circle-color': '#fff',
@@ -344,7 +345,7 @@ export async function createMap(container, { onBeforeRestyle, onRestyle }) {
             'circle-stroke-width': 3,
           },
         },
-      ],
+      ]),
     ];
     for (const [layer, before] of layers) {
       map.addLayer(
