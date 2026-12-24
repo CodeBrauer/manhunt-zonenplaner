@@ -131,4 +131,4 @@ developing software full-time for more than 13 years and tested the app myself. 
 yourself: tests and lint run in CI, and the info page shows how the zones were reconstructed and how
 accurate they are.
 
-Found a mistake or a better picture? Please open an issue.
+Found a mistake or a better picture? Please open an [issue](https://github.com/CodeBrauer/manhunt-zonenplaner/issues/new/choose).
