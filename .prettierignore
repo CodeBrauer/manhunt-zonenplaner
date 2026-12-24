@@ -1,0 +1,7 @@
+pnpm-lock.yaml
+LICENSE
+public/
+scripts/cities.json
+.claude/
+.impeccable/
+faq-material/
