@@ -312,6 +312,12 @@ tr.own th {
   display: block;
   fill: var(--accent);
 }
+.handle.own {
+  border-color: #e6007a;
+}
+.handle.own svg {
+  fill: #ff4da6;
+}
 #map .maplibregl-popup-content {
   color: #111;
   font:
