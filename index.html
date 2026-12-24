@@ -82,6 +82,7 @@
           <div class="buttons">
             <button type="button" id="draw" aria-pressed="false">Zone zeichnen</button>
             <button type="button" id="corners" aria-pressed="false" hidden>Ecken löschen</button>
+            <button type="button" id="fetch-zone" hidden>In die Kartenmitte</button>
             <button type="button" id="delete-zone" hidden>Zone löschen</button>
             <button type="button" id="undo-delete" hidden>Löschen rückgängig machen</button>
           </div>
@@ -89,7 +90,9 @@
             Klick die Ecken nacheinander an. Ein Klick auf den ersten oder letzten Punkt schließt
             die Zone.
           </p>
-          <p id="edit-hint" class="hint" hidden>Klick die Zone an und zieh an den Punkten.</p>
+          <p id="edit-hint" class="hint" hidden>
+            Am runden Griff verschiebst du die Zone. Klick sie an, um an den Punkten zu ziehen.
+          </p>
           <p id="corner-hint" class="hint" role="status" hidden>
             Tippe auf die Ecken, die weg sollen. Drei Ecken bleiben immer übrig.
           </p>

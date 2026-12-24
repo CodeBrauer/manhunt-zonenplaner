@@ -54,6 +54,8 @@ const layers = createLayers({
   dataUrl: DATA_URL,
   getPlanTransit: () => values.planTransit,
   onOverlayMoved: render,
+  onOwnMove: (polygons) => drawing.move(polygons),
+  onOwnMoved: () => drawing.commitMove(),
 });
 const values = createValues({
   seasonStats: Object.fromEntries(seasons.map((city) => [city.id, toRecord(city)])),
@@ -89,11 +91,10 @@ const fit = (polygons) => map.fitBounds(boundsOf(polygons), { padding: padding()
 function mapCenter() {
   const { top, bottom, left, right } = padding();
   const { clientWidth, clientHeight } = map.getContainer();
-  const { lng, lat } = map.unproject([
-    (left + clientWidth - right) / 2,
-    (top + clientHeight - bottom) / 2,
-  ]);
-  return [lng, lat];
+  return map
+    .unproject([(left + clientWidth - right) / 2, (top + clientHeight - bottom) / 2])
+    .wrap()
+    .toArray();
 }
 
 function goTo(center) {
@@ -129,6 +130,7 @@ function render() {
   $('share').hidden = !isPlan || !planTarget();
   $('delete-zone').hidden = !state.polygons.length;
   $('corners').hidden = !state.polygons.length;
+  $('fetch-zone').hidden = !state.polygons.length;
   $('undo-delete').hidden = !state.deletedPolygons.length || state.polygons.length > 0;
   renderEditHint();
   if (isPlan) values.renderPlan();
@@ -199,6 +201,7 @@ function setUpZoneTools() {
   $('draw').onclick = () => (isPressed('draw') ? drawing.cancel() : drawing.startPolygon());
   $('corners').onclick = () =>
     isPressed('corners') ? drawing.cancel() : drawing.startCornerRemoval();
+  $('fetch-zone').onclick = () => layers.fetchOwnZone(mapCenter());
   $('delete-zone').onclick = () => {
     state.deletedPolygons = state.polygons;
     drawing.replaceAll([]);
@@ -217,6 +220,7 @@ function renderDrawMode(mode) {
   $('corner-hint').hidden = !isRemoving;
   renderEditHint();
   mapView.setVisible('corners', isRemoving);
+  layers.setOwnMovable(mode === 'select');
 }
 
 $('cities').append(...cityButtons(showCity));

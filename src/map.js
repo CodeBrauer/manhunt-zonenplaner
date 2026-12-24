@@ -19,6 +19,8 @@ const BASEMAPS = [
   },
 ];
 const START_CENTER = [106.68, 10.81]; // Saigon
+// Keeps the size below the handle, which sits on the same point.
+const OWN_LABEL_OFFSET_EM = 1.5;
 const STYLE_TIMEOUT_MS = 6000;
 const TILE_ERRORS_BEFORE_SWITCH = 4;
 const LOCALE = {
@@ -323,6 +325,8 @@ export async function createMap(container, { onBeforeRestyle, onRestyle }) {
             'text-field': ['get', 'text'],
             'text-font': basemap.font,
             'text-size': 16,
+            'text-anchor': 'top',
+            'text-offset': [0, OWN_LABEL_OFFSET_EM],
             'text-allow-overlap': true,
           },
           paint: { 'text-color': OWN_COLOR, 'text-halo-color': '#fff', 'text-halo-width': 2 },

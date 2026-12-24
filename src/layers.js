@@ -12,6 +12,7 @@ const formatArea = (km2) =>
 
 /**
  * Everything drawn on top of the basemap. Reads `state`, only moving the old play area changes it.
+ * While the own zone is dragged, onOwnMove(polygons) gets its new place, onOwnMoved() ends the move.
  * getPlanTransit() returns the transit lines of the own plan, if there are any.
  */
 export function createLayers({
@@ -22,6 +23,8 @@ export function createLayers({
   dataUrl,
   getPlanTransit,
   onOverlayMoved,
+  onOwnMove,
+  onOwnMoved,
 }) {
   const zonesByCity = Map.groupBy(zones.features, (feature) => feature.properties.city);
   const cityPolygons = (city) =>
@@ -45,9 +48,12 @@ export function createLayers({
     }));
   }
 
-  const handle = mapView.createMarker(
-    element('div', { className: 'handle', title: 'Spielfeld verschieben', innerHTML: HANDLE_ICON }),
-  );
+  const createHandle = (title, className = '') =>
+    mapView.createMarker(
+      element('div', { className: `handle ${className}`, title, innerHTML: HANDLE_ICON }),
+    );
+
+  const handle = createHandle('Spielfeld verschieben');
   handle.on('drag', () => {
     const { lng, lat } = handle.getLngLat();
     state.overlay.center = [lng, lat];
@@ -71,6 +77,41 @@ export function createLayers({
 
   // Own zone
 
+  const ownHandle = createHandle('Eigene Zone verschieben', 'own');
+  let ownAnchor;
+  let isOwnMovable = false;
+  let isOwnMoving = false;
+
+  function renderOwnHandle() {
+    if (isOwnMovable && ownAnchor) ownHandle.setLngLat(ownAnchor).addTo(mapView.map);
+    else ownHandle.remove();
+  }
+
+  function moveOwnZone(to) {
+    const polygons = state.polygons.map((rings) =>
+      rings.map((ring) => moveRing(ring, ownAnchor, to, 0)),
+    );
+    renderOwnOutline(polygons);
+    onOwnMove(polygons);
+  }
+
+  ownHandle.on('dragstart', () => {
+    isOwnMoving = true;
+  });
+  ownHandle.on('drag', () => moveOwnZone(ownHandle.getLngLat().wrap().toArray()));
+  ownHandle.on('dragend', () => {
+    isOwnMoving = false;
+    onOwnMoved();
+  });
+
+  function renderOwnOutline(polygons) {
+    mapView.setData('own', {
+      type: 'Feature',
+      properties: {},
+      geometry: { type: 'MultiPolygon', coordinates: unionPolygons(polygons) },
+    });
+  }
+
   function renderOwnZone() {
     const corners = state.polygons.flatMap(([outer]) => outer.slice(1));
     mapView.setData('corners', {
@@ -78,26 +119,27 @@ export function createLayers({
       properties: {},
       geometry: { type: 'MultiPoint', coordinates: corners },
     });
-    mapView.setData('own', {
-      type: 'Feature',
-      properties: {},
-      geometry: { type: 'MultiPolygon', coordinates: unionPolygons(state.polygons) },
-    });
+    renderOwnOutline(state.polygons);
   }
 
   /** Overlapping polygons count once, so the labels add up to the area in the panel. */
   function renderOwnLabels(polygons) {
     const parts = unionPolygons(polygons)
-      .map((rings) => ({ rings, area: areaKm2([rings]) }))
-      .filter(({ area }) => area >= MIN_LABEL_KM2);
+      .map((rings) => ({ area: areaKm2([rings]), point: labelPoint(rings) }))
+      .toSorted((a, b) => b.area - a.area);
     mapView.setData('own-labels', {
       type: 'FeatureCollection',
-      features: parts.map(({ rings, area }) => ({
-        type: 'Feature',
-        properties: { text: formatArea(area) },
-        geometry: { type: 'Point', coordinates: labelPoint(rings) },
-      })),
+      features: parts
+        .filter(({ area }) => area >= MIN_LABEL_KM2)
+        .map(({ area, point }) => ({
+          type: 'Feature',
+          properties: { text: formatArea(area) },
+          geometry: { type: 'Point', coordinates: point },
+        })),
     });
+    if (isOwnMoving) return;
+    ownAnchor = parts[0]?.point;
+    renderOwnHandle();
   }
 
   // Headquarters, start and no-go areas
@@ -187,6 +229,14 @@ export function createLayers({
     overlayPolygons: () => overlayFeatures().map((feature) => feature.geometry.coordinates),
     renderOverlay,
     renderOwnLabels,
+    setOwnMovable(value) {
+      isOwnMovable = value;
+      renderOwnHandle();
+    },
+    fetchOwnZone(center) {
+      moveOwnZone(center);
+      onOwnMoved();
+    },
     render() {
       mapView.setVisible('seasons', state.mode === 'seasons');
       mapView.setVisible('own', state.mode === 'plan');

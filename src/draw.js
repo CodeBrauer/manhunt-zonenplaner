@@ -6,6 +6,7 @@ import {
 } from 'terra-draw';
 import { TerraDrawMapLibreGLAdapter } from 'terra-draw-maplibre-gl-adapter';
 import { OWN_COLOR } from './config.js';
+import { boundsCenter, moveRing } from './geo.js';
 
 const COORDINATE_PRECISION = 9;
 const validation = (feature, { updateType }) =>
@@ -24,10 +25,12 @@ export function createDrawing(map, { onChange, onShape, onModeChange }) {
   let isEditable = false;
   let draw;
   let isRemovingCorners = false;
+  let isSyncPaused = false;
 
   const isPolygon = ({ geometry, properties }) =>
     geometry.type === 'Polygon' && properties.mode === 'polygon';
   const isFinished = (feature) => isPolygon(feature) && !feature.properties.currentlyDrawing;
+  const finishedFeatures = () => draw.getSnapshot().filter(isFinished);
   /** Reports the current shapes, also in the middle of drawing or dragging. */
   const reportShape = () =>
     onShape(
@@ -43,13 +46,36 @@ export function createDrawing(map, { onChange, onShape, onModeChange }) {
     onModeChange(mode);
   };
   const sync = () => {
-    polygons = draw
-      .getSnapshot()
-      .filter(isFinished)
-      .map(({ geometry }) => geometry.coordinates);
+    polygons = finishedFeatures().map(({ geometry }) => geometry.coordinates);
     onChange(polygons);
     reportShape();
   };
+  /** The library also removes the corner points of a selected polygon, which must not count as a deletion. */
+  function withoutSync(update) {
+    isSyncPaused = true;
+    try {
+      update();
+    } finally {
+      isSyncPaused = false;
+    }
+  }
+  const reshape = (id, rings) =>
+    withoutSync(() =>
+      draw.updateFeatureGeometry(id, { type: 'Polygon', coordinates: withoutHoles(rings) }),
+    );
+
+  /** The library moves shapes on the flat map, which changes their real size on another latitude. */
+  function restoreSize(id) {
+    const index = finishedFeatures().findIndex((feature) => feature.id === id);
+    const before = polygons[index];
+    const after = finishedFeatures()[index].geometry.coordinates;
+    const [from, to] = [boundsCenter([before]), boundsCenter([after])];
+    reshape(
+      id,
+      before.map((ring) => moveRing(ring, from, to, 0)),
+    );
+  }
+
   const addAll = (items) => {
     const results = draw.addFeatures(
       items.map((rings) => ({
@@ -79,7 +105,7 @@ export function createDrawing(map, { onChange, onShape, onModeChange }) {
       return;
     const remaining = polygons[nearest.polygon][0].slice(1).toSpliced(nearest.index, 1);
     const items = polygons.with(nearest.polygon, [[remaining.at(-1), ...remaining]]);
-    draw.clear();
+    withoutSync(() => draw.clear());
     addAll(items);
     sync();
   }
@@ -132,14 +158,15 @@ export function createDrawing(map, { onChange, onShape, onModeChange }) {
     draw.start();
     if (polygons.length) addAll(polygons);
     setMode(isEditable ? 'select' : 'static');
-    draw.on('finish', (id, { mode }) => {
+    draw.on('finish', (id, { mode, action }) => {
+      if (action === 'dragFeature') restoreSize(id);
       sync();
       if (mode !== 'polygon') return;
       setMode('select');
       draw.selectFeature(id);
     });
     draw.on('change', (ids, type) => {
-      if (type === 'delete' && draw.getMode() === 'select') sync();
+      if (type === 'delete' && draw.getMode() === 'select' && !isSyncPaused) sync();
       else reportShape();
     });
   }
@@ -154,11 +181,14 @@ export function createDrawing(map, { onChange, onShape, onModeChange }) {
       setMode(value ? 'select' : 'static');
     },
     replaceAll(items) {
-      draw.clear();
+      withoutSync(() => draw.clear());
       if (items.length) addAll(items);
       setMode(isEditable ? 'select' : 'static');
       sync();
     },
+    /** Shows the same polygons in another place. The move only counts after commitMove(). */
+    move: (items) => finishedFeatures().forEach(({ id }, i) => reshape(id, items[i])),
+    commitMove: sync,
     pause: () => draw.stop(),
     resume: start,
   };
