@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Datenschutz – Manhunt Zonenplaner</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta
+      name="description"
+      content="Welche Daten beim Besuch des Manhunt Zonenplaners anfallen und wer sie erhält."
+    />
+    <script type="module" src="/src/privacy.js"></script>
+  </head>
+  <body class="backdrop">
+    <div class="page">
+      <header class="site-head">
+        <strong class="title">Manhunt Zonen<em>planer</em></strong>
+        <nav class="menu" aria-label="Hauptmenü">
+          <a href="index.html">Karte</a><a href="vergleich.html">Städtevergleich</a
+          ><a href="info.html">Info &amp; FAQ</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Datenschutz</h1>
+        <p class="lead">Keine Konten, keine Cookies, kein Tracking, keine Werbung.</p>
+
+        <section aria-labelledby="verantwortlich">
+          <h2 id="verantwortlich">Verantwortlich</h2>
+          <p>
+            Gabriel Wanzek, <a href="mailto:hello@codebrauer.com">hello@codebrauer.com</a>. Die
+            Anschrift steht im <a href="https://gabrielw.de/impressum.html">Impressum</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="aufruf">
+          <h2 id="aufruf">Aufruf der Seite</h2>
+          <!-- This promise needs a Caddy site block without a "log" directive. -->
+          <p>
+            Der Server steht bei netcup in Karlsruhe.
+            <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> (USA) liefert die
+            Seite aus und wehrt Angriffe ab. Beide verarbeiten dabei deine IP-Adresse und die
+            üblichen Angaben deines Browsers. Ein Zugriffsprotokoll führe ich nicht, nur bei
+            technischen Fehlern kann deine IP-Adresse protokolliert werden.
+          </p>
+        </section>
+
+        <section aria-labelledby="andere">
+          <h2 id="andere">Andere Anbieter</h2>
+          <p>
+            Einige Inhalte lädt dein Browser direkt. Diese Anbieter sehen deine IP-Adresse und
+            welche Gegend du ansiehst:
+          </p>
+          <ul>
+            <li>
+              <a href="https://openfreemap.org/privacy/">OpenFreeMap</a> (Ungarn, über Cloudflare):
+              die Karte und ihre Daten. Fällt es aus, springt
+              <a href="https://versatiles.org/privacy/">VersaTiles</a> (Deutschland) ein.
+            </li>
+            <li>
+              <a href="https://osmfoundation.org/wiki/Privacy_Policy">Nominatim</a> (Vereinigtes
+              Königreich): nur bei der Stadtsuche, mit deinem Suchbegriff.
+            </li>
+            <li>
+              <a href="https://aws.amazon.com/privacy/">Amazon Web Services</a> (USA): Höhendaten,
+              nur wenn du Werte berechnest.
+            </li>
+          </ul>
+          <p>
+            Cloudflare und Amazon sind nach dem EU-US Data Privacy Framework zertifiziert. Für das
+            Vereinigte Königreich gibt es einen Angemessenheitsbeschluss der EU.
+          </p>
+        </section>
+
+        <section aria-labelledby="plan">
+          <h2 id="plan">Dein Plan</h2>
+          <p>
+            Dein Plan liegt nur im Sitzungsspeicher deines Browsers, bis du den Tab schließt. Die
+            App braucht ihn dort zum Funktionieren (§&nbsp;25 Abs.&nbsp;2 Nr.&nbsp;2 TDDDG). In
+            einem geteilten Link steht er hinter dem Zeichen # und wird nicht an den Server
+            geschickt.
+          </p>
+        </section>
+
+        <section aria-labelledby="mail">
+          <h2 id="mail">Nachrichten</h2>
+          <p>
+            Deine E-Mail nutze ich nur, um dir zu antworten und Fehler zu beheben. Danach lösche ich
+            sie. Das Postfach liegt bei <a href="https://www.migadu.com/privacy/">Migadu</a> in der
+            Schweiz, für die es ebenfalls einen Angemessenheitsbeschluss gibt. Beiträge auf GitHub
+            und Reddit sind öffentlich, dort gelten die Regeln dieser Anbieter.
+          </p>
+        </section>
+
+        <section aria-labelledby="rechte">
+          <h2 id="rechte">Rechtsgrundlage und deine Rechte</h2>
+          <p>
+            Grundlage ist mein berechtigtes Interesse, die App sicher anzubieten und Nachrichten zu
+            beantworten (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO).
+          </p>
+          <p>
+            <strong
+              >Du kannst der Verarbeitung aus Gründen, die sich aus deiner besonderen Situation
+              ergeben, jederzeit widersprechen (Art.&nbsp;21 DSGVO).</strong
+            >
+          </p>
+          <p>
+            Außerdem hast du ein Recht auf Auskunft, Berichtigung, Löschung und Einschränkung
+            (Art.&nbsp;15 bis 18 DSGVO). Eine E-Mail genügt. Beschweren kannst du dich beim
+            <a href="https://www.baden-wuerttemberg.datenschutz.de/"
+              >Landesbeauftragten für den Datenschutz Baden-Württemberg</a
+            >.
+          </p>
+        </section>
+
+        <p class="muted">Stand: 24.&nbsp;Dezember 2026</p>
+      </main>
+      <footer class="legal">
+        <span>Inoffizielles Fanprojekt</span><a href="info.html#kontakt">Kontakt</a
+        ><a href="https://gabrielw.de/impressum.html">Impressum</a
+        ><a href="datenschutz.html">Datenschutz</a>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Info &amp; FAQ – Manhunt Zonenplaner</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:title" content="Info &amp; FAQ – Manhunt Zonenplaner" />
+    <meta
+      property="og:description"
+      content="Wie die Spielfelder von Manhunt rekonstruiert wurden, wie genau sie sind und woher die Daten stammen."
+    />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Die Spielfelder aus Wien, Bangkok, New York und Saigon im selben Maßstab"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="description"
+      content="Wie die Spielfelder von Manhunt rekonstruiert wurden, wie genau sie sind und woher die Daten stammen."
+    />
+    <script type="module" src="/src/info.js"></script>
+  </head>
+  <body class="backdrop">
+    <div class="page">
+      <header class="site-head">
+        <strong class="title">Manhunt Zonen<em>planer</em></strong>
+        <nav class="menu" aria-label="Hauptmenü">
+          <a href="index.html">Karte</a><a href="vergleich.html">Städtevergleich</a
+          ><a href="info.html" aria-current="page">Info &amp; FAQ</a>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Info &amp; FAQ</h1>
+        <p class="lead">
+          Der Manhunt Zonenplaner zeigt die Spielfelder der ersten vier Staffeln so, wie sie zum
+          Start des Spiels aussahen. Du kannst sie in echter Größe über jede andere Stadt legen,
+          eine eigene Zone zeichnen und beides mit den alten Staffeln vergleichen.
+        </p>
+        <p>
+          Das hier ist ein inoffizielles Fanprojekt. Es gehört nicht zur Show und ist nicht mit ihr
+          abgesprochen.
+        </p>
+
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">Auf dieser Seite</h2>
+          <ul>
+            <li><a href="#zonen">So sind die Zonen entstanden</a></li>
+            <li><a href="#wien">Wien</a></li>
+            <li><a href="#bangkok">Bangkok</a></li>
+            <li><a href="#newyork">New York</a></li>
+            <li><a href="#saigon">Saigon</a></li>
+            <li><a href="#orte">HQ, Spielleitung, Start, No-Go</a></li>
+            <li><a href="#werte">So wird gerechnet</a></li>
+            <li><a href="#vergleich">Städtevergleich</a></li>
+            <li><a href="#faq">Häufige Fragen</a></li>
+            <li><a href="#quellen">Quellen und Dank</a></li>
+            <li><a href="#kontakt">Kontakt und Impressum</a></li>
+          </ul>
+        </nav>
+
+        <section aria-labelledby="zonen">
+          <h2 id="zonen">So sind die Zonen entstanden</h2>
+          <p>
+            Offizielle Geodaten zu den Spielfeldern gibt es nicht. In den Folgen sind aber immer
+            wieder Karten zu sehen. Daraus lassen sich die Grenzen zurückrechnen:
+          </p>
+          <ol>
+            <li>
+              <strong>Bild auswählen.</strong> Gebraucht wird eine Einblendung, auf der möglichst
+              das ganze Spielfeld zu sehen ist.
+            </li>
+            <li>
+              <strong>Bekannte Stellen finden.</strong> Straßen, Flüsse und Kreuzungen im Bild
+              werden denselben Stellen auf einer echten Karte oder einem Satellitenbild zugeordnet.
+            </li>
+            <li>
+              <strong>Perspektive herausrechnen.</strong> Die Kamera schaut meist schräg auf die
+              Karte. Aus den bekannten Stellen ergibt sich, wie das Bild entzerrt werden muss.
+            </li>
+            <li>
+              <strong>Grenzen übertragen und prüfen.</strong> Die Ecken der Zonen bekommen echte
+              Koordinaten. Kontrolliert wird mit dem Straßennetz von OpenStreetMap, mit weiteren
+              Bildern und mit den Flächen, die die Show nennt.
+            </li>
+          </ol>
+
+          <h3 id="wien">Wien</h3>
+          <p>
+            Fünf Zonen und eine Center Zone, zusammen 376&nbsp;km². In Folge&nbsp;1 liegt das
+            Spielfeld auf einem Satellitenbild, deshalb diente hier ein Satellitenbild als
+            Vergleich.
+          </p>
+          <figure>
+            <img
+              src="/info/wien-grenze.webp"
+              width="1400"
+              height="955"
+              loading="lazy"
+              alt="Satellitenbild von Wien aus Folge 1 mit nachgezeichneten Zonengrenzen"
+            />
+            <figcaption>
+              Folge&nbsp;1, 53:45. Gelb sind die nachgezeichneten Grenzen, grün die Eckpunkte.
+              Orange umrandet ist das Tanklager Lobau, das nicht zum Spielfeld gehört.
+            </figcaption>
+          </figure>
+          <p>
+            <strong>Genauigkeit:</strong> Zwei verschiedene Bilder ergeben fast dieselbe Grenze. Der
+            Unterschied liegt meist bei rund 30&nbsp;m, stellenweise bei mehr als 130&nbsp;m.
+          </p>
+
+          <h3 id="bangkok">Bangkok</h3>
+          <p>Acht Zonen und eine Center Zone, zusammen 548&nbsp;km².</p>
+          <figure>
+            <img
+              src="/info/bangkok-strassenabgleich.webp"
+              width="1200"
+              height="750"
+              loading="lazy"
+              alt="Zonenkarte von Bangkok aus Folge 1, darüber Straßen und Flüsse aus OpenStreetMap"
+            />
+            <figcaption>
+              Folge&nbsp;1, 41:52. Die farbigen Flächen sind die Zonen aus der Serie. Darüber liegt
+              OpenStreetMap: Straßen in Gelb, Orange und Pink, Gewässer in Türkis. Läuft der Fluss
+              genau auf dem Fluss der Serie, stimmt die Entzerrung.
+            </figcaption>
+          </figure>
+          <p>
+            <strong>Genauigkeit:</strong> Drei Bilder stimmen bis auf etwa 100&nbsp;m überein. Zwei
+            Flächen weichen von den Angaben der Show ab: Die Center Zone kommt auf 28,5 statt
+            30&nbsp;km², Zone&nbsp;3 auf 71,5 statt 65&nbsp;km².
+          </p>
+
+          <h3 id="newyork">New York</h3>
+          <p>
+            Manhattan und zwei Außengebiete, zusammen 612&nbsp;km². Hier musste nichts rekonstruiert
+            werden: Die Grenzen stammen unverändert von der Karte
+            <a href="https://manhuntmap.at/">manhuntmap.at</a> von mindphlux und der Community.
+          </p>
+
+          <h3 id="saigon">Saigon</h3>
+          <p>
+            Ein einziges Feld ohne Zonen. Ohne den Flughafen sind es 667&nbsp;km², mit ihm
+            677&nbsp;km². Die Show nennt je nach Folge 672 oder 675&nbsp;km².
+          </p>
+          <figure>
+            <img
+              src="/info/saigon-strassenabgleich.webp"
+              width="1200"
+              height="750"
+              loading="lazy"
+              alt="Karte von Saigon aus Folge 0, darüber Hauptstraßen aus OpenStreetMap und die berechnete Grenze"
+            />
+            <figcaption>
+              Folge&nbsp;0, 58:08. Rot ist die berechnete Grenze, gelb und orange sind Hauptstraßen
+              aus OpenStreetMap. Die Ecke ganz rechts liegt außerhalb des Bildes.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="/info/saigon-flughafen.webp"
+              width="925"
+              height="500"
+              loading="lazy"
+              alt="Vergrößerter Ausschnitt mit dem Flughafen Tan Son Nhat und nachgezeichnetem Umriss"
+            />
+            <figcaption>
+              Vergrößerter Ausschnitt aus demselben Bild. Türkis ist der nachgezeichnete Umriss des
+              Flughafens, der als Sperrzone nicht zum Spielfeld gehört.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="/info/saigon-foto-ecken.webp"
+              width="1400"
+              height="700"
+              loading="lazy"
+              alt="Acht vergrößerte Ausschnitte eines Fotos, in jedem ist eine Ecke des Spielfelds markiert"
+            />
+            <figcaption>
+              Gegenprobe: Am 8.&nbsp;November 2026, zwei Wochen nach der ersten Folge, postete Ette
+              (etienne.paff), Teilnehmer in Staffel&nbsp;3 und&nbsp;4, auf Instagram
+              <a href="https://www.instagram.com/p/DffFz3CiGxU/?img_index=6"
+                >ein Foto einer Karte mit dem Spielfeld</a
+              >. Die roten Kreise markieren seine acht Ecken. Die Form ist dieselbe wie in der
+              Serie. Für die Koordinaten zählt aber das Bild aus Folge&nbsp;0.
+            </figcaption>
+          </figure>
+          <p>
+            <strong>Genauigkeit:</strong> Am unsichersten ist die Ostecke. Sie ist aus den beiden
+            angrenzenden Kanten verlängert. Ein Bild aus Folge&nbsp;1 ergibt dort einen Punkt, der
+            rund 600&nbsp;m weiter westlich liegt.
+          </p>
+        </section>
+
+        <section aria-labelledby="orte">
+          <h2 id="orte">HQ, Spielleitung, Start und No-Go-Areas</h2>
+          <p>
+            Diese Orte kannst du auf der Karte einzeln einblenden. Ein Klick auf den Punkt zeigt die
+            Quelle. Spieler und einzelne Hunter sind bewusst nicht eingezeichnet.
+          </p>
+          <figure>
+            <img
+              src="/info/bangkok-startpunkt.webp"
+              width="1000"
+              height="565"
+              loading="lazy"
+              alt="Nahaufnahme der Serienkarte am Startpunkt in Bangkok mit darübergelegtem Straßennetz"
+            />
+            <figcaption>
+              Startpunkt in Bangkok, Folge&nbsp;1, 2:44. Türkis sind Straßen aus OpenStreetMap, der
+              kleine rote Kreis markiert die abgelesene Pfeilspitze.
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="/info/saigon-spielleitung.webp"
+              width="1200"
+              height="678"
+              loading="lazy"
+              alt="Nahaufnahme der Serienkarte an der Flussschleife in Saigon mit darübergelegtem Straßennetz"
+            />
+            <figcaption>
+              Spielleitung in Saigon, Folge&nbsp;2, 30:45. Türkis sind Straßen aus OpenStreetMap,
+              der kleine rote Kreis markiert die abgelesene Pfeilspitze.
+            </figcaption>
+          </figure>
+          <ul>
+            <li>
+              <strong>Hunter HQ:</strong> In der Serie heißt es je nach Staffel „Einsatzleitung“
+              oder „Taskforce HQ“. Hier steht überall „Hunter HQ“.
+            </li>
+            <li>
+              <strong>Gerundet:</strong> Hunter HQ und Spielleitung in New York und Saigon sind nur
+              auf rund 100&nbsp;m genau eingetragen, weil dort vermutlich ganz normale Leute wohnen.
+              Auch das Hunter HQ in Wien ist nur ungefähr verortet.
+            </li>
+            <li>
+              <strong>Vermutet:</strong> Die Spielleitung in Bangkok saß wahrscheinlich in einem
+              Hotel in der Soi Phetchaburi&nbsp;35. Der Hinweis stammt aus der Community. Er passt
+              zu einem Kommentar von @manhuntmedia, laut dem die Taskforce einen Häuserblock
+              entfernt war.
+            </li>
+            <li>
+              <strong>Nicht bekannt:</strong> Die Spielleitung in Wien wurde nicht öffentlich
+              genannt. Für Bangkok und New York sind keine No-Go-Areas bekannt.
+            </li>
+            <li>
+              <strong>Gefahrenzonen in Saigon:</strong> Die vier orangefarbenen Gebiete galten nicht
+              zum Spielstart. Sie kamen später dazu und sollten nachts nicht betreten werden
+              (Folge&nbsp;5).
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="werte">
+          <h2 id="werte">So wird gerechnet</h2>
+          <p>
+            Alle Spielfelder werden mit derselben Methode gemessen, auch deine eigene Zone. Nur so
+            sind die Zahlen vergleichbar. Für eigene Zonen rechnet dein Browser, für die alten
+            Staffeln sind die Werte schon hinterlegt. Grundlage sind die Kartendaten von
+            OpenStreetMap in der höchsten Detailstufe von OpenFreeMap.
+          </p>
+          <dl class="values">
+            <dt>Straßen</dt>
+            <dd>
+              Alles von der Autobahn bis zur Wohnstraße. Bei getrennten Fahrbahnen zählen beide.
+              Fußwege, Feldwege und Zufahrten zählen nicht.
+            </dd>
+            <dt>Wasser</dt>
+            <dd>Flüsse, Seen, Kanäle und Meer innerhalb der Grenze, ohne Schwimmbecken.</dd>
+            <dt>Grünflächen</dt>
+            <dd>Parks, Wald und Wiesen, ohne Äcker.</dd>
+            <dt>Bahn- und U-Bahn-Stationen</dt>
+            <dd>
+              Gleiche Namen im Umkreis von 500&nbsp;m zählen als eine Station. Tram- und
+              Bushaltestellen sind nicht dabei.
+            </dd>
+            <dt>Einwohner</dt>
+            <dd>
+              Eine Schätzung von WorldPop für 2025 in einem Raster von rund einem Kilometer. Es ist
+              also keine amtliche Einwohnerzahl, und einzelne Städte können deutlich danebenliegen.
+              Mumbai zum Beispiel kommt zu niedrig heraus.
+            </dd>
+            <dt>Höhenunterschied und Steigung</dt>
+            <dd>
+              Der Höhenunterschied ist die Spanne, in der die mittleren 90&nbsp;% der Fläche liegen.
+              Einzelne Gipfel verzerren ihn deshalb nicht. Die mittlere Steigung zeigt, wie hügelig
+              es im Schnitt ist. Beides stammt aus offenen Höhendaten.
+            </dd>
+            <dt>Verwinkelung</dt>
+            <dd>
+              Misst, wie gleichmäßig sich die Straßen in Abschnitten von rund 2&nbsp;km auf alle
+              Himmelsrichtungen verteilen. 100&nbsp;% heißt: keine bevorzugte Richtung. Ein
+              niedriger Wert heißt: Schachbrettmuster.
+            </dd>
+          </dl>
+          <p>
+            <strong>Stimmt das?</strong> Als Test wurde ein 11&nbsp;km² großes Stück der Wiener
+            Innenstadt zusätzlich direkt aus den Rohdaten von OpenStreetMap berechnet. Die App kommt
+            auf 166,5&nbsp;km Straße, die Rohdaten auf 166,3&nbsp;km. Wasser- und Grünfläche weichen
+            um weniger als 1 % ab, die Zahl der Stationen ist gleich.
+          </p>
+          <p class="muted">
+            Die Zahlen sind nur so vollständig wie OpenStreetMap. Fehlt dort etwas, fehlt es auch
+            hier.
+          </p>
+        </section>
+
+        <section aria-labelledby="vergleich">
+          <h2 id="vergleich">Städtevergleich</h2>
+          <p>
+            Der <a href="vergleich.html">Städtevergleich</a> enthält neben den vier Staffeln viele
+            Städte, die sich die Community wünscht. Für diese Städte gibt es kein Spielfeld.
+            Gemessen wird deshalb ein Kreis von 550&nbsp;km² um das Zentrum. So groß waren die vier
+            Spielfelder im Durchschnitt.
+          </p>
+          <dl class="values">
+            <dt>Englisch</dt>
+            <dd>
+              EF English Proficiency Index 2026. Der Wert gilt für das ganze Land, nicht für die
+              einzelne Stadt. Steht dort „Landessprache“, ist Englisch Alltags- oder Amtssprache.
+              Für Taipeh, Sarajevo und Nikosia nennt der Index keinen Wert.
+            </dd>
+            <dt>Kriminalität</dt>
+            <dd>
+              Crime Index von <a href="https://www.numbeo.com/crime/">Numbeo</a>, Stand 24.12.2026.
+              Er beruht auf einer Umfrage unter Nutzern und ist keine Polizeistatistik.
+            </dd>
+            <dt>Längster Tag</dt>
+            <dd>
+              Die Tageslänge zur Sommersonnenwende, berechnet aus dem Breitengrad. Auf der
+              Südhalbkugel liegt sie im Dezember.
+            </dd>
+          </dl>
+          <p>
+            <strong>Rot und Grün</strong> zeigen, was die Community als gut fürs Spiel nennt:
+            hügelig, verwinkelt, dicht bebaut, viel Grün, ein gutes ÖPNV-Netz, verbreitetes
+            Englisch, wenig Kriminalität und lange Tage. Das ist kein Urteil über eine Stadt.
+          </p>
+          <p>
+            Manches ist der Community genauso wichtig, lässt sich aber nicht fair in eine Zahl
+            fassen. Diese Punkte bewertet die App nicht:
+          </p>
+          <ul>
+            <li>wie entspannt Einheimische auf das Spiel reagieren</li>
+            <li>Polizeipräsenz, Videoüberwachung und Gesetze</li>
+            <li>Sicherheit für Frauen</li>
+            <li>wie bekannt das Format vor Ort ist</li>
+            <li>Kosten, Anreise und Einreise</li>
+            <li>Hygiene und medizinische Versorgung</li>
+            <li>Mobilfunk- und GPS-Abdeckung</li>
+            <li>Wetter</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="faq">
+          <h2 id="faq">Häufige Fragen</h2>
+          <details>
+            <summary>Ich habe einen Fehler gefunden. Was jetzt?</summary>
+            <p>
+              Am meisten hilft ein Bild aus einer Folge, möglichst mit Folge und Uhrzeit. Gut sind
+              nahe Karteneinblendungen, auf denen Straßen zu erkennen sind.
+            </p>
+            <p>Wie du mich erreichst, steht unter <a href="#kontakt">Kontakt</a>.</p>
+          </details>
+          <details>
+            <summary>Warum fehlt bei einer Stadt die Spielleitung oder eine No-Go-Area?</summary>
+            <p>
+              Dann war dazu weder in den verwendeten Bildern noch bei der Community etwas zu finden,
+              oder der Ort ist nicht öffentlich. In der App steht der Grund neben dem ausgegrauten
+              Schalter.
+            </p>
+          </details>
+          <details>
+            <summary>Warum schrumpfen die Zonen nicht?</summary>
+            <p>
+              Die Karte zeigt nur den Stand zum Start. Der ist für die Planung einer neuen Stadt
+              entscheidend, und nur so lassen sich die Staffeln direkt vergleichen.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Warum sieht ein Spielfeld in einer anderen Stadt größer oder kleiner aus?
+            </summary>
+            <p>
+              Webkarten zeigen Gebiete umso größer, je weiter sie vom Äquator entfernt sind. Die App
+              gleicht das aus. Auf dem Bildschirm wirkt das Feld aus Bangkok in Berlin deshalb
+              größer, am Boden ist es gleich groß. Mit ganzen Ländern kannst du das auf
+              <a href="https://thetruesize.com/">thetruesize.com</a> ausprobieren.
+            </p>
+          </details>
+          <details>
+            <summary>Darf ich den Code und die Daten verwenden?</summary>
+            <p>Ja, mit wenigen Ausnahmen:</p>
+            <ul>
+              <li>
+                <strong>Code:</strong>
+                <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPLv3</a>. Wenn du eine
+                geänderte Version veröffentlichst, muss auch sie unter der GPLv3 stehen.<span
+                  id="source"
+                  hidden
+                >
+                  Der Quellcode liegt auf <a id="source-link">GitHub</a>.</span
+                >
+              </li>
+              <li>
+                <strong>Zonen und Orte in Wien, Bangkok und Saigon sowie die ÖPNV-Linien:</strong>
+                <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>, die Lizenz
+                von OpenStreetMap. Nenne den Manhunt Zonenplaner und die OpenStreetMap-Mitwirkenden
+                als Quelle. Veröffentlichst du geänderte Daten, müssen sie ebenfalls unter der ODbL
+                stehen.
+              </li>
+              <li>
+                <strong>Ausgenommen:</strong> die Zonen und Orte in New York (frag dafür bei
+                <a href="https://manhuntmap.at/">manhuntmap.at</a> nach), die Bilder auf dieser
+                Seite und die Werte aus anderen Quellen, zum Beispiel Einwohner, Englisch und Crime
+                Index. Für sie gelten die Bedingungen der jeweiligen Quelle.
+              </li>
+            </ul>
+            <p>
+              Welche Datei worunter fällt, steht in der
+              <a href="/data/README.md">Übersicht zu den Daten</a>.
+            </p>
+          </details>
+          <details>
+            <summary>Was passiert mit meinen Daten?</summary>
+            <p>
+              Die App hat keine Konten, setzt kein Tracking ein und speichert deinen Plan nicht auf
+              einem Server. Der Plan steckt nur im Teil des Links hinter dem #, und den schickt dein
+              Browser nicht mit. Damit er beim Wechsel zwischen den Seiten nicht verloren geht,
+              merkt ihn sich dein Browser, bis du den Tab schließt.
+            </p>
+            <p>
+              Einige Inhalte lädt dein Browser direkt von anderen Anbietern. Diese sehen dabei deine
+              IP-Adresse: OpenFreeMap (oder als Ersatz VersaTiles) für die Karte, Nominatim für die
+              Stadtsuche samt deinem Suchbegriff und Amazon Web Services für die Höhendaten. Mehr
+              dazu steht unter <a href="datenschutz.html">Datenschutz</a>.
+            </p>
+          </details>
+        </section>
+
+        <section aria-labelledby="quellen">
+          <h2 id="quellen">Quellen und Dank</h2>
+          <div class="thanks">
+            <h3>Großer Dank an mindphlux</h3>
+            <p>
+              Die komplette New-York-Karte stammt von mindphlux und der Community:
+              <a href="https://manhuntmap.at/">manhuntmap.at</a>. Ohne diese Arbeit gäbe es die
+              Staffel hier nicht in dieser Qualität.
+            </p>
+          </div>
+
+          <h3>Aus der Community</h3>
+          <ul>
+            <li>
+              <a href="https://manhunt-tracker.netlify.app/">Manhunt Tracker</a> für Bangkok: Mit
+              ihm wurden Zonen, Startpunkt und Hunter HQ gegengeprüft.
+            </li>
+            <li>
+              <a href="https://www.reddit.com/r/manhuntmedia/">r/manhuntmedia</a>, vor allem die
+              Beiträge zur
+              <a
+                href="https://www.reddit.com/r/manhuntmedia/comments/1f2pevi/location_der_zentrale_in_bangkok/"
+                >Zentrale in Bangkok</a
+              >
+              und zu den
+              <a
+                href="https://www.reddit.com/r/manhuntmedia/comments/1xguakc/welche_districts_in_der_zone/"
+                >Distrikten in Saigon</a
+              >
+            </li>
+            <li>Alle, die Städte und Kriterien für den Vergleich vorgeschlagen haben</li>
+          </ul>
+
+          <h3>Daten</h3>
+          <ul>
+            <li>
+              Kartendaten: ©
+              <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende,
+              aufbereitet von <a href="https://openmaptiles.org/">OpenMapTiles</a>, bereitgestellt
+              von <a href="https://openfreemap.org/">OpenFreeMap</a>, ersatzweise
+              <a href="https://versatiles.org/">VersaTiles</a>
+            </li>
+            <li>Stadtsuche: <a href="https://nominatim.org/">Nominatim</a></li>
+            <li>
+              Einwohner: <a href="https://www.worldpop.org/">WorldPop</a>, Global2 R2025A, 2025,
+              <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>, für die
+              App in Kacheln zerlegt und gerundet
+            </li>
+            <li>
+              Höhen: <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> von
+              Mapzen auf AWS
+            </li>
+            <li>
+              Englisch: <a href="https://www.ef.com/wwen/epi/">EF English Proficiency Index 2026</a>
+            </li>
+            <li>Kriminalität: <a href="https://www.numbeo.com/">Numbeo.com</a></li>
+            <li>
+              Satelliten- und Luftbilder für den Abgleich in Wien:
+              <a href="https://s2maps.eu/">Sentinel-2 cloudless</a> von EOX und
+              <a href="https://basemap.at/">basemap.at</a>
+            </li>
+          </ul>
+
+          <h3>Software</h3>
+          <p>
+            <a href="https://maplibre.org/">MapLibre</a> für die Karte,
+            <a href="https://terradraw.io/">Terra Draw</a> zum Zeichnen und
+            <a href="https://tom-select.js.org/">Tom Select</a> für die Städtelisten.
+          </p>
+
+          <p class="muted">
+            Die Bilder auf dieser Seite sind bearbeitete Ausschnitte aus Folgen von Manhunt und
+            erklären die Rekonstruktion. Die Rechte daran liegen bei der Show. Das Foto zu Saigon
+            stammt von Ette (<a href="https://www.instagram.com/p/DffFz3CiGxU/?img_index=6"
+              >etienne.paff auf Instagram</a
+            >).
+          </p>
+        </section>
+
+        <section aria-labelledby="kontakt">
+          <h2 id="kontakt">Kontakt und Impressum</h2>
+          <p>Korrekturen, Ideen und bessere Bilder sind willkommen:</p>
+          <ul>
+            <li>E-Mail: <a href="mailto:hello@codebrauer.com">hello@codebrauer.com</a></li>
+            <li id="issues" hidden>
+              GitHub: <a id="issues-link">Issue anlegen</a> (öffentlich, du brauchst ein
+              GitHub-Konto)
+            </li>
+            <li id="report" hidden>
+              Reddit: <a id="report-link">Beitrag zum Manhunt Zonenplaner</a>
+            </li>
+          </ul>
+          <p>
+            Wer hinter der Seite steht, findest du im
+            <a href="https://gabrielw.de/impressum.html">Impressum</a>.
+          </p>
+        </section>
+      </main>
+      <footer class="legal">
+        <span>Inoffizielles Fanprojekt</span><a href="#kontakt">Kontakt</a
+        ><a href="https://gabrielw.de/impressum.html">Impressum</a
+        ><a href="datenschutz.html">Datenschutz</a>
+      </footer>
+    </div>
+  </body>
+</html>
