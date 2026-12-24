@@ -1,0 +1,1388 @@
+{
+ "sources": {
+  "english": {
+   "name": "EF English Proficiency Index",
+   "edition": "2026",
+   "url": "https://www.ef.com/wwen/epi/",
+   "retrieved": "2026-12-24"
+  },
+  "crime": {
+   "name": "Numbeo Crime Index by City",
+   "edition": "Current Crime Index (Stand 2026-12-24)",
+   "url": "https://www.numbeo.com/crime/rankings_current.jsp",
+   "retrieved": "2026-12-24"
+  }
+ },
+ "cities": [
+  {
+   "id": "wien",
+   "name": "Wien",
+   "country": "Österreich",
+   "group": "season",
+   "center": [
+    16.37152,
+    48.20808
+   ],
+   "english": {
+    "score": 613
+   },
+   "crime": 29.7
+  },
+  {
+   "id": "bangkok",
+   "name": "Bangkok",
+   "country": "Thailand",
+   "group": "season",
+   "center": [
+    100.49351,
+    13.75249
+   ],
+   "english": {
+    "score": 406
+   },
+   "crime": 38.4
+  },
+  {
+   "id": "newyork",
+   "name": "New York",
+   "country": "USA",
+   "group": "season",
+   "center": [
+    -73.98597,
+    40.75701
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 50.9
+  },
+  {
+   "id": "saigon",
+   "name": "Saigon",
+   "country": "Vietnam",
+   "group": "season",
+   "center": [
+    106.69804,
+    10.77253
+   ],
+   "english": {
+    "score": 489
+   },
+   "crime": 49.4
+  },
+  {
+   "id": "istanbul",
+   "name": "Istanbul",
+   "country": "Türkei",
+   "group": "top",
+   "center": [
+    28.97587,
+    41.00638
+   ],
+   "english": {
+    "score": 484
+   },
+   "crime": 47.9
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "country": "Vereinigtes Königreich",
+   "group": "top",
+   "center": [
+    -0.12777,
+    51.50745
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 54.9
+  },
+  {
+   "id": "tokio",
+   "name": "Tokio",
+   "country": "Japan",
+   "group": "top",
+   "center": [
+    139.76691,
+    35.68316
+   ],
+   "english": {
+    "score": 450
+   },
+   "crime": 24.5
+  },
+  {
+   "id": "rom",
+   "name": "Rom",
+   "country": "Italien",
+   "group": "top",
+   "center": [
+    12.48293,
+    41.89332
+   ],
+   "english": {
+    "score": 541
+   },
+   "crime": 46.9
+  },
+  {
+   "id": "neapel",
+   "name": "Neapel",
+   "country": "Italien",
+   "group": "top",
+   "center": [
+    14.24877,
+    40.83588
+   ],
+   "english": {
+    "score": 541
+   },
+   "crime": 62.1
+  },
+  {
+   "id": "lissabon",
+   "name": "Lissabon",
+   "country": "Portugal",
+   "group": "top",
+   "center": [
+    -9.13659,
+    38.70775
+   ],
+   "english": {
+    "score": 605
+   },
+   "crime": 33.1
+  },
+  {
+   "id": "prag",
+   "name": "Prag",
+   "country": "Tschechien",
+   "group": "top",
+   "center": [
+    14.42125,
+    50.08747
+   ],
+   "english": {
+    "score": 569
+   },
+   "crime": 24.6
+  },
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "country": "Spanien",
+   "group": "southEurope",
+   "center": [
+    2.17074,
+    41.38609
+   ],
+   "english": {
+    "score": 539
+   },
+   "crime": 52.2
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "country": "Spanien",
+   "group": "southEurope",
+   "center": [
+    -3.70388,
+    40.41686
+   ],
+   "english": {
+    "score": 539
+   },
+   "crime": 29.1
+  },
+  {
+   "id": "mailand",
+   "name": "Mailand",
+   "country": "Italien",
+   "group": "southEurope",
+   "center": [
+    9.19064,
+    45.46391
+   ],
+   "english": {
+    "score": 541
+   },
+   "crime": 54.1
+  },
+  {
+   "id": "athen",
+   "name": "Athen",
+   "country": "Griechenland",
+   "group": "southEurope",
+   "center": [
+    23.73567,
+    37.9755
+   ],
+   "english": {
+    "score": 595
+   },
+   "crime": 55.1
+  },
+  {
+   "id": "marseille",
+   "name": "Marseille",
+   "country": "Frankreich",
+   "group": "southEurope",
+   "center": [
+    5.37779,
+    43.2964
+   ],
+   "english": {
+    "score": 530
+   },
+   "crime": 67.2
+  },
+  {
+   "id": "porto",
+   "name": "Porto",
+   "country": "Portugal",
+   "group": "southEurope",
+   "center": [
+    -8.61035,
+    41.15022
+   ],
+   "english": {
+    "score": 605
+   },
+   "crime": 33.9
+  },
+  {
+   "id": "venedig",
+   "name": "Venedig",
+   "country": "Italien",
+   "group": "southEurope",
+   "center": [
+    12.33867,
+    45.43426
+   ],
+   "english": {
+    "score": 541
+   },
+   "crime": 30.21,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "budapest",
+   "name": "Budapest",
+   "country": "Ungarn",
+   "group": "eastEurope",
+   "center": [
+    19.05427,
+    47.4981
+   ],
+   "english": {
+    "score": 585
+   },
+   "crime": 33.7
+  },
+  {
+   "id": "warschau",
+   "name": "Warschau",
+   "country": "Polen",
+   "group": "eastEurope",
+   "center": [
+    21.0058,
+    52.23177
+   ],
+   "english": {
+    "score": 587
+   },
+   "crime": 25.4
+  },
+  {
+   "id": "bukarest",
+   "name": "Bukarest",
+   "country": "Rumänien",
+   "group": "eastEurope",
+   "center": [
+    26.10268,
+    44.43614
+   ],
+   "english": {
+    "score": 593
+   },
+   "crime": 28.4
+  },
+  {
+   "id": "krakau",
+   "name": "Krakau",
+   "country": "Polen",
+   "group": "eastEurope",
+   "center": [
+    19.93686,
+    50.06195
+   ],
+   "english": {
+    "score": 587
+   },
+   "crime": 25.1
+  },
+  {
+   "id": "bratislava",
+   "name": "Bratislava",
+   "country": "Slowakei",
+   "group": "eastEurope",
+   "center": [
+    17.10829,
+    48.1435
+   ],
+   "english": {
+    "score": 594
+   },
+   "crime": 30.4
+  },
+  {
+   "id": "riga",
+   "name": "Riga",
+   "country": "Lettland",
+   "group": "eastEurope",
+   "center": [
+    24.10518,
+    56.9494
+   ],
+   "english": {
+    "score": 592
+   },
+   "crime": 37.2
+  },
+  {
+   "id": "zagreb",
+   "name": "Zagreb",
+   "country": "Kroatien",
+   "group": "eastEurope",
+   "center": [
+    15.97728,
+    45.8131
+   ],
+   "english": {
+    "score": 608
+   },
+   "crime": 21.6
+  },
+  {
+   "id": "sarajevo",
+   "name": "Sarajevo",
+   "country": "Bosnien und Herzegowina",
+   "group": "eastEurope",
+   "center": [
+    18.41261,
+    43.85707
+   ],
+   "english": null,
+   "crime": 43.4
+  },
+  {
+   "id": "sofia",
+   "name": "Sofia",
+   "country": "Bulgarien",
+   "group": "eastEurope",
+   "center": [
+    23.32174,
+    42.6977
+   ],
+   "english": {
+    "score": 583
+   },
+   "crime": 38.4
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "country": "Frankreich",
+   "group": "northWestEurope",
+   "center": [
+    2.34746,
+    48.85752
+   ],
+   "english": {
+    "score": 530
+   },
+   "crime": 58.3
+  },
+  {
+   "id": "amsterdam",
+   "name": "Amsterdam",
+   "country": "Niederlande",
+   "group": "northWestEurope",
+   "center": [
+    4.89245,
+    52.37308
+   ],
+   "english": {
+    "score": 609
+   },
+   "crime": 30.1
+  },
+  {
+   "id": "oslo",
+   "name": "Oslo",
+   "country": "Norwegen",
+   "group": "northWestEurope",
+   "center": [
+    10.73897,
+    59.91333
+   ],
+   "english": {
+    "score": 603
+   },
+   "crime": 34.2
+  },
+  {
+   "id": "stockholm",
+   "name": "Stockholm",
+   "country": "Schweden",
+   "group": "northWestEurope",
+   "center": [
+    18.07109,
+    59.32512
+   ],
+   "english": {
+    "score": 615
+   },
+   "crime": 46.0
+  },
+  {
+   "id": "helsinki",
+   "name": "Helsinki",
+   "country": "Finnland",
+   "group": "northWestEurope",
+   "center": [
+    24.94354,
+    60.16662
+   ],
+   "english": {
+    "score": 586
+   },
+   "crime": 25.1
+  },
+  {
+   "id": "dublin",
+   "name": "Dublin",
+   "country": "Irland",
+   "group": "northWestEurope",
+   "center": [
+    -6.26056,
+    53.34938
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 54.0
+  },
+  {
+   "id": "edinburgh",
+   "name": "Edinburgh",
+   "country": "Vereinigtes Königreich",
+   "group": "northWestEurope",
+   "center": [
+    -3.18837,
+    55.95335
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 30.6
+  },
+  {
+   "id": "manchester",
+   "name": "Manchester",
+   "country": "Vereinigtes Königreich",
+   "group": "northWestEurope",
+   "center": [
+    -2.2369,
+    53.48106
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 55.7
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    13.39513,
+    52.51739
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 44.7
+  },
+  {
+   "id": "hamburg",
+   "name": "Hamburg",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    9.9929,
+    53.55086
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 40.5
+  },
+  {
+   "id": "koeln",
+   "name": "Köln",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    6.95997,
+    50.93836
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 45.7
+  },
+  {
+   "id": "muenchen",
+   "name": "München",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    11.57538,
+    48.13711
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 21.5
+  },
+  {
+   "id": "ruhrgebiet",
+   "name": "Ruhrgebiet (Essen)",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    7.01582,
+    51.45822
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 44.6,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "duisburg",
+   "name": "Duisburg",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    6.75956,
+    51.435
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 53.6,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "frankfurt",
+   "name": "Frankfurt",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    8.68209,
+    50.11064
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 45.8
+  },
+  {
+   "id": "bielefeld",
+   "name": "Bielefeld",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    8.53101,
+    52.0191
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 36.69,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "rhein-neckar",
+   "name": "Rhein-Neckar (Mannheim)",
+   "country": "Deutschland",
+   "group": "dach",
+   "center": [
+    8.46731,
+    49.48929
+   ],
+   "english": {
+    "score": 611
+   },
+   "crime": 42.16,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "malta",
+   "name": "Malta (Valletta)",
+   "country": "Malta",
+   "group": "islands",
+   "center": [
+    14.51366,
+    35.899
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 36.24,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "madeira",
+   "name": "Madeira (Funchal)",
+   "country": "Portugal",
+   "group": "islands",
+   "center": [
+    -16.90868,
+    32.64965
+   ],
+   "english": {
+    "score": 605
+   },
+   "crime": 19.51,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "teneriffa",
+   "name": "Teneriffa (Santa Cruz)",
+   "country": "Spanien",
+   "group": "islands",
+   "center": [
+    -16.25078,
+    28.46718
+   ],
+   "english": {
+    "score": 539
+   },
+   "crime": 29.44,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "sardinien",
+   "name": "Sardinien (Cagliari)",
+   "country": "Italien",
+   "group": "islands",
+   "center": [
+    9.11331,
+    39.2172
+   ],
+   "english": {
+    "score": 541
+   },
+   "crime": 37.0
+  },
+  {
+   "id": "kreta",
+   "name": "Kreta (Heraklion)",
+   "country": "Griechenland",
+   "group": "islands",
+   "center": [
+    25.13321,
+    35.33916
+   ],
+   "english": {
+    "score": 595
+   },
+   "crime": 27.01,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "zypern",
+   "name": "Zypern (Nikosia)",
+   "country": "Zypern",
+   "group": "islands",
+   "center": [
+    33.36388,
+    35.17465
+   ],
+   "english": null,
+   "crime": 32.5
+  },
+  {
+   "id": "seoul",
+   "name": "Seoul",
+   "country": "Südkorea",
+   "group": "eastAsia",
+   "center": [
+    126.97829,
+    37.56668
+   ],
+   "english": {
+    "score": 515
+   },
+   "crime": 25.6
+  },
+  {
+   "id": "hongkong",
+   "name": "Hongkong",
+   "country": "Hongkong",
+   "group": "eastAsia",
+   "center": [
+    114.15828,
+    22.28183
+   ],
+   "english": {
+    "score": 536
+   },
+   "crime": 21.6
+  },
+  {
+   "id": "chongqing",
+   "name": "Chongqing",
+   "country": "China",
+   "group": "eastAsia",
+   "center": [
+    106.57337,
+    29.56011
+   ],
+   "english": {
+    "score": 466
+   },
+   "crime": 22.14,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "taipeh",
+   "name": "Taipeh",
+   "country": "Taiwan",
+   "group": "eastAsia",
+   "center": [
+    121.51712,
+    25.04772
+   ],
+   "english": null,
+   "crime": 16.4
+  },
+  {
+   "id": "osaka",
+   "name": "Osaka",
+   "country": "Japan",
+   "group": "eastAsia",
+   "center": [
+    135.50145,
+    34.69376
+   ],
+   "english": {
+    "score": 450
+   },
+   "crime": 32.5
+  },
+  {
+   "id": "peking",
+   "name": "Peking",
+   "country": "China",
+   "group": "eastAsia",
+   "center": [
+    116.39126,
+    39.90736
+   ],
+   "english": {
+    "score": 466
+   },
+   "crime": 25.3
+  },
+  {
+   "id": "kuala-lumpur",
+   "name": "Kuala Lumpur",
+   "country": "Malaysia",
+   "group": "southeastAsia",
+   "center": [
+    101.69424,
+    3.1517
+   ],
+   "english": {
+    "score": 574
+   },
+   "crime": 58.9
+  },
+  {
+   "id": "hanoi",
+   "name": "Hanoi",
+   "country": "Vietnam",
+   "group": "southeastAsia",
+   "center": [
+    105.85069,
+    21.0323
+   ],
+   "english": {
+    "score": 489
+   },
+   "crime": 33.6
+  },
+  {
+   "id": "singapur",
+   "name": "Singapur",
+   "country": "Singapur",
+   "group": "southeastAsia",
+   "center": [
+    103.85146,
+    1.28354
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 22.3
+  },
+  {
+   "id": "manila",
+   "name": "Manila",
+   "country": "Philippinen",
+   "group": "southeastAsia",
+   "center": [
+    120.98036,
+    14.59045
+   ],
+   "english": {
+    "score": 565
+   },
+   "crime": 64.7
+  },
+  {
+   "id": "jakarta",
+   "name": "Jakarta",
+   "country": "Indonesien",
+   "group": "southeastAsia",
+   "center": [
+    106.82717,
+    -6.1754
+   ],
+   "english": {
+    "score": 469
+   },
+   "crime": 52.6
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "country": "Indien",
+   "group": "southAsia",
+   "center": [
+    72.8562,
+    19.06
+   ],
+   "english": {
+    "score": 479
+   },
+   "crime": 43.9
+  },
+  {
+   "id": "neu-delhi",
+   "name": "Neu-Delhi",
+   "country": "Indien",
+   "group": "southAsia",
+   "center": [
+    77.21938,
+    28.63177
+   ],
+   "english": {
+    "score": 479
+   },
+   "crime": 59.2
+  },
+  {
+   "id": "bangalore",
+   "name": "Bangalore",
+   "country": "Indien",
+   "group": "southAsia",
+   "center": [
+    77.59008,
+    12.97679
+   ],
+   "english": {
+    "score": 479
+   },
+   "crime": 53.6
+  },
+  {
+   "id": "kathmandu",
+   "name": "Kathmandu",
+   "country": "Nepal",
+   "group": "southAsia",
+   "center": [
+    85.32058,
+    27.70832
+   ],
+   "english": {
+    "score": 518
+   },
+   "crime": 36.3
+  },
+  {
+   "id": "montreal",
+   "name": "Montreal",
+   "country": "Kanada",
+   "group": "northAmerica",
+   "center": [
+    -73.56981,
+    45.50318
+   ],
+   "english": {
+    "native": true,
+    "note": "Alltagssprache ist Französisch"
+   },
+   "crime": 32.8
+  },
+  {
+   "id": "vancouver",
+   "name": "Vancouver",
+   "country": "Kanada",
+   "group": "northAmerica",
+   "center": [
+    -123.12067,
+    49.28276
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 42.8
+  },
+  {
+   "id": "ottawa",
+   "name": "Ottawa",
+   "country": "Kanada",
+   "group": "northAmerica",
+   "center": [
+    -75.69011,
+    45.42088
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 30.3
+  },
+  {
+   "id": "buenos-aires",
+   "name": "Buenos Aires",
+   "country": "Argentinien",
+   "group": "latinAmerica",
+   "center": [
+    -58.38163,
+    -34.60371
+   ],
+   "english": {
+    "score": 563
+   },
+   "crime": 62.8
+  },
+  {
+   "id": "santiago-de-chile",
+   "name": "Santiago de Chile",
+   "country": "Chile",
+   "group": "latinAmerica",
+   "center": [
+    -70.65128,
+    -33.43742
+   ],
+   "english": {
+    "score": 521
+   },
+   "crime": 64.1
+  },
+  {
+   "id": "medellin",
+   "name": "Medellín",
+   "country": "Kolumbien",
+   "group": "latinAmerica",
+   "center": [
+    -75.56814,
+    6.25002
+   ],
+   "english": {
+    "score": 481
+   },
+   "crime": 53.9
+  },
+  {
+   "id": "mexiko-stadt",
+   "name": "Mexiko-Stadt",
+   "country": "Mexiko",
+   "group": "latinAmerica",
+   "center": [
+    -99.1332,
+    19.43265
+   ],
+   "english": {
+    "score": 431
+   },
+   "crime": 66.1
+  },
+  {
+   "id": "montevideo",
+   "name": "Montevideo",
+   "country": "Uruguay",
+   "group": "latinAmerica",
+   "center": [
+    -56.19976,
+    -34.90648
+   ],
+   "english": {
+    "score": 547
+   },
+   "crime": 57.0
+  },
+  {
+   "id": "rio-de-janeiro",
+   "name": "Rio de Janeiro",
+   "country": "Brasilien",
+   "group": "latinAmerica",
+   "center": [
+    -43.17568,
+    -22.9109
+   ],
+   "english": {
+    "score": 469
+   },
+   "crime": 75.2
+  },
+  {
+   "id": "lima",
+   "name": "Lima",
+   "country": "Peru",
+   "group": "latinAmerica",
+   "center": [
+    -77.03111,
+    -12.04758
+   ],
+   "english": {
+    "score": 523
+   },
+   "crime": 70.2
+  },
+  {
+   "id": "panama-stadt",
+   "name": "Panama-Stadt",
+   "country": "Panama",
+   "group": "latinAmerica",
+   "center": [
+    -79.53418,
+    8.97145
+   ],
+   "english": {
+    "score": 485
+   },
+   "crime": 46.3
+  },
+  {
+   "id": "la-paz",
+   "name": "La Paz",
+   "country": "Bolivien",
+   "group": "latinAmerica",
+   "center": [
+    -68.13356,
+    -16.49571
+   ],
+   "english": {
+    "score": 522
+   },
+   "crime": 59.65,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "havanna",
+   "name": "Havanna",
+   "country": "Kuba",
+   "group": "latinAmerica",
+   "center": [
+    -82.35868,
+    23.13747
+   ],
+   "english": {
+    "score": 507
+   },
+   "crime": 35.06,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "caracas",
+   "name": "Caracas",
+   "country": "Venezuela",
+   "group": "latinAmerica",
+   "center": [
+    -66.91463,
+    10.506
+   ],
+   "english": {
+    "score": 519
+   },
+   "crime": 81.4
+  },
+  {
+   "id": "casablanca",
+   "name": "Casablanca",
+   "country": "Marokko",
+   "group": "africa",
+   "center": [
+    -7.62003,
+    33.59451
+   ],
+   "english": {
+    "score": 492
+   },
+   "crime": 55.3
+  },
+  {
+   "id": "marrakesch",
+   "name": "Marrakesch",
+   "country": "Marokko",
+   "group": "africa",
+   "center": [
+    -7.98892,
+    31.62583
+   ],
+   "english": {
+    "score": 492
+   },
+   "crime": 44.96,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "tanger",
+   "name": "Tanger",
+   "country": "Marokko",
+   "group": "africa",
+   "center": [
+    -5.81309,
+    35.7843
+   ],
+   "english": {
+    "score": 492
+   },
+   "crime": 46.84,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "kairo",
+   "name": "Kairo",
+   "country": "Ägypten",
+   "group": "africa",
+   "center": [
+    31.23575,
+    30.04439
+   ],
+   "english": {
+    "score": 452
+   },
+   "crime": 49.6
+  },
+  {
+   "id": "kapstadt",
+   "name": "Kapstadt",
+   "country": "Südafrika",
+   "group": "africa",
+   "center": [
+    18.42367,
+    -33.92538
+   ],
+   "english": {
+    "score": 588
+   },
+   "crime": 73.7
+  },
+  {
+   "id": "dakar",
+   "name": "Dakar",
+   "country": "Senegal",
+   "group": "africa",
+   "center": [
+    -17.43206,
+    14.66953
+   ],
+   "english": {
+    "score": 440
+   },
+   "crime": 46.99,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "nairobi",
+   "name": "Nairobi",
+   "country": "Kenia",
+   "group": "africa",
+   "center": [
+    36.81728,
+    -1.289
+   ],
+   "english": {
+    "score": 582
+   },
+   "crime": 58.8
+  },
+  {
+   "id": "addis-abeba",
+   "name": "Addis Abeba",
+   "country": "Äthiopien",
+   "group": "africa",
+   "center": [
+    38.76063,
+    9.01023
+   ],
+   "english": {
+    "score": 506
+   },
+   "crime": 49.56,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "daressalam",
+   "name": "Daressalam",
+   "country": "Tansania",
+   "group": "africa",
+   "center": [
+    39.28036,
+    -6.81608
+   ],
+   "english": {
+    "score": 477
+   },
+   "crime": 55.35,
+   "crimeNote": "wenige Angaben"
+  },
+  {
+   "id": "baku",
+   "name": "Baku",
+   "country": "Aserbaidschan",
+   "group": "middleEast",
+   "center": [
+    49.8328,
+    40.37559
+   ],
+   "english": {
+    "score": 451
+   },
+   "crime": 29.7
+  },
+  {
+   "id": "almaty",
+   "name": "Almaty",
+   "country": "Kasachstan",
+   "group": "middleEast",
+   "center": [
+    76.94573,
+    43.23639
+   ],
+   "english": {
+    "score": 424
+   },
+   "crime": 52.7
+  },
+  {
+   "id": "astana",
+   "name": "Astana",
+   "country": "Kasachstan",
+   "group": "middleEast",
+   "center": [
+    71.43047,
+    51.12828
+   ],
+   "english": {
+    "score": 424
+   },
+   "crime": 33.3
+  },
+  {
+   "id": "riad",
+   "name": "Riad",
+   "country": "Saudi-Arabien",
+   "group": "middleEast",
+   "center": [
+    46.71601,
+    24.63892
+   ],
+   "english": {
+    "score": 406
+   },
+   "crime": 24.5
+  },
+  {
+   "id": "tiflis",
+   "name": "Tiflis",
+   "country": "Georgien",
+   "group": "middleEast",
+   "center": [
+    44.80145,
+    41.69346
+   ],
+   "english": {
+    "score": 540
+   },
+   "crime": 26.7
+  },
+  {
+   "id": "beirut",
+   "name": "Beirut",
+   "country": "Libanon",
+   "group": "middleEast",
+   "center": [
+    35.50256,
+    33.88923
+   ],
+   "english": {
+    "score": 448
+   },
+   "crime": 46.7
+  },
+  {
+   "id": "sydney",
+   "name": "Sydney",
+   "country": "Australien",
+   "group": "oceania",
+   "center": [
+    151.20618,
+    -33.8732
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 33.7
+  },
+  {
+   "id": "auckland",
+   "name": "Auckland",
+   "country": "Neuseeland",
+   "group": "oceania",
+   "center": [
+    174.7626,
+    -36.8524
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 47.1
+  },
+  {
+   "id": "christchurch",
+   "name": "Christchurch",
+   "country": "Neuseeland",
+   "group": "oceania",
+   "center": [
+    172.63584,
+    -43.53055
+   ],
+   "english": {
+    "native": true
+   },
+   "crime": 44.6
+  }
+ ]
+}

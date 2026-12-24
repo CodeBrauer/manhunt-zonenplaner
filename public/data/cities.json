@@ -1,0 +1,2439 @@
+[
+ {
+  "id": "wien",
+  "name": "Wien",
+  "country": "Österreich",
+  "group": "season",
+  "center": [
+   16.37152,
+   48.20808
+  ],
+  "english": {
+   "score": 613
+  },
+  "crime": 29.7,
+  "stats": {
+   "areaKm2": 376.0584,
+   "roadKm": 3009.7028,
+   "waterKm2": 15.6244,
+   "greenKm2": 128.7919,
+   "winding": 0.6299,
+   "population": 1993917.3274,
+   "stations": 164,
+   "heightRangeM": 209.082,
+   "slope": 0.0537
+  }
+ },
+ {
+  "id": "bangkok",
+  "name": "Bangkok",
+  "country": "Thailand",
+  "group": "season",
+  "center": [
+   100.49351,
+   13.75249
+  ],
+  "english": {
+   "score": 406
+  },
+  "crime": 38.4,
+  "stats": {
+   "areaKm2": 547.927,
+   "roadKm": 9024.5148,
+   "waterKm2": 21.9333,
+   "greenKm2": 25.9128,
+   "winding": 0.6132,
+   "population": 5983574.3052,
+   "stations": 121,
+   "heightRangeM": 8,
+   "slope": 0.0202
+  }
+ },
+ {
+  "id": "newyork",
+  "name": "New York",
+  "country": "USA",
+  "group": "season",
+  "center": [
+   -73.98597,
+   40.75701
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 50.9,
+  "stats": {
+   "areaKm2": 611.899,
+   "roadKm": 7824.7958,
+   "waterKm2": 101.5338,
+   "greenKm2": 67.9915,
+   "winding": 0.3377,
+   "population": 6737898.5935,
+   "stations": 385,
+   "heightRangeM": 48.7656,
+   "slope": 0.0256
+  }
+ },
+ {
+  "id": "saigon",
+  "name": "Saigon",
+  "country": "Vietnam",
+  "group": "season",
+  "center": [
+   106.69804,
+   10.77253
+  ],
+  "english": {
+   "score": 489
+  },
+  "crime": 49.4,
+  "stats": {
+   "areaKm2": 666.7509,
+   "roadKm": 8796.8881,
+   "waterKm2": 51.639,
+   "greenKm2": 19.5095,
+   "winding": 0.7519,
+   "population": 8737991.0069,
+   "stations": 19,
+   "heightRangeM": 26,
+   "slope": 0.0198
+  }
+ },
+ {
+  "id": "istanbul",
+  "name": "Istanbul",
+  "country": "Türkei",
+  "group": "top",
+  "center": [
+   28.97587,
+   41.00638
+  ],
+  "english": {
+   "score": 484
+  },
+  "crime": 47.9,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 7238.2133,
+   "waterKm2": 213.5833,
+   "greenKm2": 56.6467,
+   "winding": 0.8611,
+   "population": 7195781.4027,
+   "stations": 112,
+   "heightRangeM": 128.6641,
+   "slope": 0.0839
+  }
+ },
+ {
+  "id": "london",
+  "name": "London",
+  "country": "Vereinigtes Königreich",
+  "group": "top",
+  "center": [
+   -0.12777,
+   51.50745
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 54.9,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 7335.4403,
+   "waterKm2": 17.5784,
+   "greenKm2": 112.752,
+   "winding": 0.7589,
+   "population": 5059287.9082,
+   "stations": 389,
+   "heightRangeM": 74.5195,
+   "slope": 0.0227
+  }
+ },
+ {
+  "id": "tokio",
+  "name": "Tokio",
+  "country": "Japan",
+  "group": "top",
+  "center": [
+   139.76691,
+   35.68316
+  ],
+  "english": {
+   "score": 450
+  },
+  "crime": 24.5,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 10435.8173,
+   "waterKm2": 82.3582,
+   "greenKm2": 37.1122,
+   "winding": 0.7376,
+   "population": 7627186.2715,
+   "stations": 448,
+   "heightRangeM": 45,
+   "slope": 0.0373
+  }
+ },
+ {
+  "id": "rom",
+  "name": "Rom",
+  "country": "Italien",
+  "group": "top",
+  "center": [
+   12.48293,
+   41.89332
+  ],
+  "english": {
+   "score": 541
+  },
+  "crime": 46.9,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4850.7948,
+   "waterKm2": 4.546,
+   "greenKm2": 101.096,
+   "winding": 0.7795,
+   "population": 2073261.4559,
+   "stations": 120,
+   "heightRangeM": 87.5547,
+   "slope": 0.0521
+  }
+ },
+ {
+  "id": "neapel",
+  "name": "Neapel",
+  "country": "Italien",
+  "group": "top",
+  "center": [
+   14.24877,
+   40.83588
+  ],
+  "english": {
+   "score": 541
+  },
+  "crime": 62.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3258.5525,
+   "waterKm2": 214.7546,
+   "greenKm2": 45.8434,
+   "winding": 0.7533,
+   "population": 1910682.2013,
+   "stations": 123,
+   "heightRangeM": 232.4883,
+   "slope": 0.0703
+  }
+ },
+ {
+  "id": "lissabon",
+  "name": "Lissabon",
+  "country": "Portugal",
+  "group": "top",
+  "center": [
+   -9.13659,
+   38.70775
+  ],
+  "english": {
+   "score": 605
+  },
+  "crime": 33.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4679.4514,
+   "waterKm2": 195.1378,
+   "greenKm2": 122.7318,
+   "winding": 0.8483,
+   "population": 1593232.9307,
+   "stations": 104,
+   "heightRangeM": 149.4727,
+   "slope": 0.0657
+  }
+ },
+ {
+  "id": "prag",
+  "name": "Prag",
+  "country": "Tschechien",
+  "group": "top",
+  "center": [
+   14.42125,
+   50.08747
+  ],
+  "english": {
+   "score": 569
+  },
+  "crime": 24.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3926.4924,
+   "waterKm2": 9.7316,
+   "greenKm2": 171.6535,
+   "winding": 0.728,
+   "population": 1302748.0013,
+   "stations": 118,
+   "heightRangeM": 168.6641,
+   "slope": 0.0497
+  }
+ },
+ {
+  "id": "barcelona",
+  "name": "Barcelona",
+  "country": "Spanien",
+  "group": "southEurope",
+  "center": [
+   2.17074,
+   41.38609
+  ],
+  "english": {
+   "score": 539
+  },
+  "crime": 52.2,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3731.4335,
+   "waterKm2": 218.7255,
+   "greenKm2": 134.0723,
+   "winding": 0.7189,
+   "population": 2904960.8954,
+   "stations": 206,
+   "heightRangeM": 266.0469,
+   "slope": 0.0945
+  }
+ },
+ {
+  "id": "madrid",
+  "name": "Madrid",
+  "country": "Spanien",
+  "group": "southEurope",
+  "center": [
+   -3.70388,
+   40.41686
+  ],
+  "english": {
+   "score": 539
+  },
+  "crime": 29.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 6284.729,
+   "waterKm2": 1.9094,
+   "greenKm2": 167.5729,
+   "winding": 0.7328,
+   "population": 3915355.0771,
+   "stations": 282,
+   "heightRangeM": 133.1641,
+   "slope": 0.042
+  }
+ },
+ {
+  "id": "mailand",
+  "name": "Mailand",
+  "country": "Italien",
+  "group": "southEurope",
+  "center": [
+   9.19064,
+   45.46391
+  ],
+  "english": {
+   "score": 541
+  },
+  "crime": 54.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4711.2494,
+   "waterKm2": 9.1541,
+   "greenKm2": 83.693,
+   "winding": 0.6087,
+   "population": 2317654.9524,
+   "stations": 158,
+   "heightRangeM": 62.9063,
+   "slope": 0.017
+  }
+ },
+ {
+  "id": "athen",
+  "name": "Athen",
+  "country": "Griechenland",
+  "group": "southEurope",
+  "center": [
+   23.73567,
+   37.9755
+  ],
+  "english": {
+   "score": 595
+  },
+  "crime": 55.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 7834.431,
+   "waterKm2": 71.6395,
+   "greenKm2": 132.9593,
+   "winding": 0.6929,
+   "population": 3038565.0317,
+   "stations": 83,
+   "heightRangeM": 482.8203,
+   "slope": 0.1086
+  }
+ },
+ {
+  "id": "marseille",
+  "name": "Marseille",
+  "country": "Frankreich",
+  "group": "southEurope",
+  "center": [
+   5.37779,
+   43.2964
+  ],
+  "english": {
+   "score": 530
+  },
+  "crime": 67.2,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2188.803,
+   "waterKm2": 202.929,
+   "greenKm2": 166.8501,
+   "winding": 0.8449,
+   "population": 967477.3945,
+   "stations": 46,
+   "heightRangeM": 380.1328,
+   "slope": 0.1482
+  }
+ },
+ {
+  "id": "porto",
+  "name": "Porto",
+  "country": "Portugal",
+  "group": "southEurope",
+  "center": [
+   -8.61035,
+   41.15022
+  ],
+  "english": {
+   "score": 605
+  },
+  "crime": 33.9,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4297.0814,
+   "waterKm2": 128.5762,
+   "greenKm2": 129.6764,
+   "winding": 0.8911,
+   "population": 1053416.9399,
+   "stations": 104,
+   "heightRangeM": 188.0039,
+   "slope": 0.0838
+  }
+ },
+ {
+  "id": "venedig",
+  "name": "Venedig",
+  "country": "Italien",
+  "group": "southEurope",
+  "center": [
+   12.33867,
+   45.43426
+  ],
+  "english": {
+   "score": 541
+  },
+  "crime": 30.21,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1053.712,
+   "waterKm2": 322.5248,
+   "greenKm2": 21.3952,
+   "winding": 0.6185,
+   "population": 258285.7213,
+   "stations": 12,
+   "heightRangeM": 2.3828,
+   "slope": 0.0112
+  }
+ },
+ {
+  "id": "budapest",
+  "name": "Budapest",
+  "country": "Ungarn",
+  "group": "eastEurope",
+  "center": [
+   19.05427,
+   47.4981
+  ],
+  "english": {
+   "score": 585
+  },
+  "crime": 33.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4609.0104,
+   "waterKm2": 18.3601,
+   "greenKm2": 178.9656,
+   "winding": 0.5434,
+   "population": 1622518.1889,
+   "stations": 140,
+   "heightRangeM": 250.9805,
+   "slope": 0.0545
+  }
+ },
+ {
+  "id": "warschau",
+  "name": "Warschau",
+  "country": "Polen",
+  "group": "eastEurope",
+  "center": [
+   21.0058,
+   52.23177
+  ],
+  "english": {
+   "score": 587
+  },
+  "crime": 25.4,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4283.5629,
+   "waterKm2": 12.4344,
+   "greenKm2": 215.3239,
+   "winding": 0.5009,
+   "population": 1958882.881,
+   "stations": 94,
+   "heightRangeM": 32.5195,
+   "slope": 0.0113
+  }
+ },
+ {
+  "id": "bukarest",
+  "name": "Bukarest",
+  "country": "Rumänien",
+  "group": "eastEurope",
+  "center": [
+   26.10268,
+   44.43614
+  ],
+  "english": {
+   "score": 593
+  },
+  "crime": 28.4,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4397.2711,
+   "waterKm2": 15.8953,
+   "greenKm2": 92.6182,
+   "winding": 0.5286,
+   "population": 2033961.9763,
+   "stations": 92,
+   "heightRangeM": 32.4609,
+   "slope": 0.0156
+  }
+ },
+ {
+  "id": "krakau",
+  "name": "Krakau",
+  "country": "Polen",
+  "group": "eastEurope",
+  "center": [
+   19.93686,
+   50.06195
+  ],
+  "english": {
+   "score": 587
+  },
+  "crime": 25.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2962.008,
+   "waterKm2": 8.99,
+   "greenKm2": 200.545,
+   "winding": 0.7352,
+   "population": 939303.9864,
+   "stations": 37,
+   "heightRangeM": 131.8164,
+   "slope": 0.0419
+  }
+ },
+ {
+  "id": "bratislava",
+  "name": "Bratislava",
+  "country": "Slowakei",
+  "group": "eastEurope",
+  "center": [
+   17.10829,
+   48.1435
+  ],
+  "english": {
+   "score": 594
+  },
+  "crime": 30.4,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1841.6981,
+   "waterKm2": 21.1041,
+   "greenKm2": 198.3506,
+   "winding": 0.5882,
+   "population": 517992.0405,
+   "stations": 21,
+   "heightRangeM": 256.2734,
+   "slope": 0.0548
+  }
+ },
+ {
+  "id": "riga",
+  "name": "Riga",
+  "country": "Lettland",
+  "group": "eastEurope",
+  "center": [
+   24.10518,
+   56.9494
+  ],
+  "english": {
+   "score": 592
+  },
+  "crime": 37.2,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2597.7364,
+   "waterKm2": 68.8209,
+   "greenKm2": 223.2007,
+   "winding": 0.6057,
+   "population": 658174.826,
+   "stations": 34,
+   "heightRangeM": 21.543,
+   "slope": 0.0181
+  }
+ },
+ {
+  "id": "zagreb",
+  "name": "Zagreb",
+  "country": "Kroatien",
+  "group": "eastEurope",
+  "center": [
+   15.97728,
+   45.8131
+  ],
+  "english": {
+   "score": 608
+  },
+  "crime": 21.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2888.373,
+   "waterKm2": 7.2489,
+   "greenKm2": 244.3503,
+   "winding": 0.7113,
+   "population": 776826.5952,
+   "stations": 18,
+   "heightRangeM": 526.8672,
+   "slope": 0.0944
+  }
+ },
+ {
+  "id": "sarajevo",
+  "name": "Sarajevo",
+  "country": "Bosnien und Herzegowina",
+  "group": "eastEurope",
+  "center": [
+   18.41261,
+   43.85707
+  ],
+  "english": null,
+  "crime": 43.4,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2049.8612,
+   "waterKm2": 1.3837,
+   "greenKm2": 384.1649,
+   "winding": 0.8411,
+   "population": 373520.703,
+   "stations": 13,
+   "heightRangeM": 850.418,
+   "slope": 0.2384
+  }
+ },
+ {
+  "id": "sofia",
+  "name": "Sofia",
+  "country": "Bulgarien",
+  "group": "eastEurope",
+  "center": [
+   23.32174,
+   42.6977
+  ],
+  "english": {
+   "score": 583
+  },
+  "crime": 38.4,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3055.3622,
+   "waterKm2": 7.0921,
+   "greenKm2": 159.7013,
+   "winding": 0.686,
+   "population": 1254011.3511,
+   "stations": 73,
+   "heightRangeM": 853.4297,
+   "slope": 0.0638
+  }
+ },
+ {
+  "id": "paris",
+  "name": "Paris",
+  "country": "Frankreich",
+  "group": "northWestEurope",
+  "center": [
+   2.34746,
+   48.85752
+  ],
+  "english": {
+   "score": 530
+  },
+  "crime": 58.3,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 7596.1522,
+   "waterKm2": 14.4627,
+   "greenKm2": 92.9413,
+   "winding": 0.7494,
+   "population": 6311109.1298,
+   "stations": 456,
+   "heightRangeM": 108.0156,
+   "slope": 0.0346
+  }
+ },
+ {
+  "id": "amsterdam",
+  "name": "Amsterdam",
+  "country": "Niederlande",
+  "group": "northWestEurope",
+  "center": [
+   4.89245,
+   52.37308
+  ],
+  "english": {
+   "score": 609
+  },
+  "crime": 30.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3942.2783,
+   "waterKm2": 113.1338,
+   "greenKm2": 242.6481,
+   "winding": 0.4831,
+   "population": 1310104.3626,
+   "stations": 58,
+   "heightRangeM": 4.043,
+   "slope": 0.0106
+  }
+ },
+ {
+  "id": "oslo",
+  "name": "Oslo",
+  "country": "Norwegen",
+  "group": "northWestEurope",
+  "center": [
+   10.73897,
+   59.91333
+  ],
+  "english": {
+   "score": 603
+  },
+  "crime": 34.2,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2457.6757,
+   "waterKm2": 109.9284,
+   "greenKm2": 250.6558,
+   "winding": 0.7764,
+   "population": 895074.2463,
+   "stations": 126,
+   "heightRangeM": 364.5625,
+   "slope": 0.1014
+  }
+ },
+ {
+  "id": "stockholm",
+  "name": "Stockholm",
+  "country": "Schweden",
+  "group": "northWestEurope",
+  "center": [
+   18.07109,
+   59.32512
+  ],
+  "english": {
+   "score": 615
+  },
+  "crime": 46,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4048.7832,
+   "waterKm2": 95.8655,
+   "greenKm2": 208.5084,
+   "winding": 0.7916,
+   "population": 1429359.7905,
+   "stations": 181,
+   "heightRangeM": 53.5156,
+   "slope": 0.0471
+  }
+ },
+ {
+  "id": "helsinki",
+  "name": "Helsinki",
+  "country": "Finnland",
+  "group": "northWestEurope",
+  "center": [
+   24.94354,
+   60.16662
+  ],
+  "english": {
+   "score": 586
+  },
+  "crime": 25.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2233.7381,
+   "waterKm2": 282.266,
+   "greenKm2": 115.3471,
+   "winding": 0.731,
+   "population": 833862.2115,
+   "stations": 95,
+   "heightRangeM": 53.5234,
+   "slope": 0.0286
+  }
+ },
+ {
+  "id": "dublin",
+  "name": "Dublin",
+  "country": "Irland",
+  "group": "northWestEurope",
+  "center": [
+   -6.26056,
+   53.34938
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 54,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4150.7326,
+   "waterKm2": 86.363,
+   "greenKm2": 134.7375,
+   "winding": 0.7766,
+   "population": 1323817.1025,
+   "stations": 42,
+   "heightRangeM": 189.4922,
+   "slope": 0.0305
+  }
+ },
+ {
+  "id": "edinburgh",
+  "name": "Edinburgh",
+  "country": "Vereinigtes Königreich",
+  "group": "northWestEurope",
+  "center": [
+   -3.18837,
+   55.95335
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 30.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2184.0596,
+   "waterKm2": 210.3887,
+   "greenKm2": 138.1882,
+   "winding": 0.7197,
+   "population": 642001.5308,
+   "stations": 19,
+   "heightRangeM": 245.8047,
+   "slope": 0.0525
+  }
+ },
+ {
+  "id": "manchester",
+  "name": "Manchester",
+  "country": "Vereinigtes Königreich",
+  "group": "northWestEurope",
+  "center": [
+   -2.2369,
+   53.48106
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 55.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 5938.0607,
+   "waterKm2": 8.9888,
+   "greenKm2": 151.0937,
+   "winding": 0.7951,
+   "population": 1960190.7497,
+   "stations": 59,
+   "heightRangeM": 152.0625,
+   "slope": 0.0272
+  }
+ },
+ {
+  "id": "berlin",
+  "name": "Berlin",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   13.39513,
+   52.51739
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 44.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4518.5451,
+   "waterKm2": 16.2681,
+   "greenKm2": 153.1597,
+   "winding": 0.5741,
+   "population": 2875478.9895,
+   "stations": 288,
+   "heightRangeM": 26.4102,
+   "slope": 0.0165
+  }
+ },
+ {
+  "id": "hamburg",
+  "name": "Hamburg",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   9.9929,
+   53.55086
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 40.5,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3753.5758,
+   "waterKm2": 43.8246,
+   "greenKm2": 132.9916,
+   "winding": 0.6977,
+   "population": 1647793.4989,
+   "stations": 132,
+   "heightRangeM": 37.3086,
+   "slope": 0.0174
+  }
+ },
+ {
+  "id": "koeln",
+  "name": "Köln",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   6.95997,
+   50.93836
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 45.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3852.125,
+   "waterKm2": 22.8982,
+   "greenKm2": 163.021,
+   "winding": 0.6981,
+   "population": 1391307.7909,
+   "stations": 51,
+   "heightRangeM": 62.375,
+   "slope": 0.0185
+  }
+ },
+ {
+  "id": "muenchen",
+  "name": "München",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   11.57538,
+   48.13711
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 21.5,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3903.8421,
+   "waterKm2": 7.0526,
+   "greenKm2": 184.6808,
+   "winding": 0.6067,
+   "population": 1806688.1881,
+   "stations": 151,
+   "heightRangeM": 101.7813,
+   "slope": 0.0217
+  }
+ },
+ {
+  "id": "ruhrgebiet",
+  "name": "Ruhrgebiet (Essen)",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   7.01582,
+   51.45822
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 44.6,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4480.92,
+   "waterKm2": 10.8473,
+   "greenKm2": 189.8886,
+   "winding": 0.7981,
+   "population": 1427770.9432,
+   "stations": 95,
+   "heightRangeM": 127.2344,
+   "slope": 0.0402
+  }
+ },
+ {
+  "id": "duisburg",
+  "name": "Duisburg",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   6.75956,
+   51.435
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 53.6,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3745.8929,
+   "waterKm2": 29.8501,
+   "greenKm2": 165.1223,
+   "winding": 0.7482,
+   "population": 1100723.4644,
+   "stations": 66,
+   "heightRangeM": 69.0625,
+   "slope": 0.0196
+  }
+ },
+ {
+  "id": "frankfurt",
+  "name": "Frankfurt",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   8.68209,
+   50.11064
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 45.8,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3488.3773,
+   "waterKm2": 8.795,
+   "greenKm2": 205.9511,
+   "winding": 0.6667,
+   "population": 1319258.3453,
+   "stations": 161,
+   "heightRangeM": 82.8633,
+   "slope": 0.0237
+  }
+ },
+ {
+  "id": "bielefeld",
+  "name": "Bielefeld",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   8.53101,
+   52.0191
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 36.69,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2755.2923,
+   "waterKm2": 3.2034,
+   "greenKm2": 190.6294,
+   "winding": 0.7324,
+   "population": 474295.3844,
+   "stations": 21,
+   "heightRangeM": 130.0352,
+   "slope": 0.0369
+  }
+ },
+ {
+  "id": "rhein-neckar",
+  "name": "Rhein-Neckar (Mannheim)",
+  "country": "Deutschland",
+  "group": "dach",
+  "center": [
+   8.46731,
+   49.48929
+  ],
+  "english": {
+   "score": 611
+  },
+  "crime": 42.16,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3063.2879,
+   "waterKm2": 25.605,
+   "greenKm2": 140.9579,
+   "winding": 0.6072,
+   "population": 769034.824,
+   "stations": 66,
+   "heightRangeM": 17.0234,
+   "slope": 0.0167
+  }
+ },
+ {
+  "id": "malta",
+  "name": "Malta (Valletta)",
+  "country": "Malta",
+  "group": "islands",
+  "center": [
+   14.51366,
+   35.899
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 36.24,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1809.9192,
+   "waterKm2": 349.1171,
+   "greenKm2": 12.2776,
+   "winding": 0.9083,
+   "population": 481271.5421,
+   "stations": 0,
+   "heightRangeM": 133.9883,
+   "slope": 0.0666
+  }
+ },
+ {
+  "id": "madeira",
+  "name": "Madeira (Funchal)",
+  "country": "Portugal",
+  "group": "islands",
+  "center": [
+   -16.90868,
+   32.64965
+  ],
+  "english": {
+   "score": 605
+  },
+  "crime": 19.51,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1156.9687,
+   "waterKm2": 280.9675,
+   "greenKm2": 155.3631,
+   "winding": 0.9144,
+   "population": 188820.8429,
+   "stations": 0,
+   "heightRangeM": 1314.0039,
+   "slope": 0.4022
+  }
+ },
+ {
+  "id": "teneriffa",
+  "name": "Teneriffa (Santa Cruz)",
+  "country": "Spanien",
+  "group": "islands",
+  "center": [
+   -16.25078,
+   28.46718
+  ],
+  "english": {
+   "score": 539
+  },
+  "crime": 29.44,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1514.655,
+   "waterKm2": 270.9196,
+   "greenKm2": 68.1162,
+   "winding": 0.8417,
+   "population": 399069.8522,
+   "stations": 0,
+   "heightRangeM": 760.4844,
+   "slope": 0.2803
+  }
+ },
+ {
+  "id": "sardinien",
+  "name": "Sardinien (Cagliari)",
+  "country": "Italien",
+  "group": "islands",
+  "center": [
+   9.11331,
+   39.2172
+  ],
+  "english": {
+   "score": 541
+  },
+  "crime": 37,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1868.5431,
+   "waterKm2": 251.7346,
+   "greenKm2": 30.3223,
+   "winding": 0.7044,
+   "population": 354800.193,
+   "stations": 19,
+   "heightRangeM": 86.2617,
+   "slope": 0.0305
+  }
+ },
+ {
+  "id": "kreta",
+  "name": "Kreta (Heraklion)",
+  "country": "Griechenland",
+  "group": "islands",
+  "center": [
+   25.13321,
+   35.33916
+  ],
+  "english": {
+   "score": 595
+  },
+  "crime": 27.01,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1771.994,
+   "waterKm2": 245.1385,
+   "greenKm2": 9.3427,
+   "winding": 0.8579,
+   "population": 197925.2135,
+   "stations": 0,
+   "heightRangeM": 397.5508,
+   "slope": 0.1663
+  }
+ },
+ {
+  "id": "zypern",
+  "name": "Zypern (Nikosia)",
+  "country": "Zypern",
+  "group": "islands",
+  "center": [
+   33.36388,
+   35.17465
+  ],
+  "english": null,
+  "crime": 32.5,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3233.6608,
+   "waterKm2": 1.5315,
+   "greenKm2": 68.2531,
+   "winding": 0.758,
+   "population": 390719.5597,
+   "stations": 0,
+   "heightRangeM": 189.6797,
+   "slope": 0.0452
+  }
+ },
+ {
+  "id": "seoul",
+  "name": "Seoul",
+  "country": "Südkorea",
+  "group": "eastAsia",
+  "center": [
+   126.97829,
+   37.56668
+  ],
+  "english": {
+   "score": 515
+  },
+  "crime": 25.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 7264.4823,
+   "waterKm2": 33.0552,
+   "greenKm2": 164.7205,
+   "winding": 0.7608,
+   "population": 8165770.9493,
+   "stations": 268,
+   "heightRangeM": 269,
+   "slope": 0.1179
+  }
+ },
+ {
+  "id": "hongkong",
+  "name": "Hongkong",
+  "country": "Hongkong",
+  "group": "eastAsia",
+  "center": [
+   114.15828,
+   22.28183
+  ],
+  "english": {
+   "score": 536
+  },
+  "crime": 21.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1979.3314,
+   "waterKm2": 277.7797,
+   "greenKm2": 153.7223,
+   "winding": 0.8072,
+   "population": 4926038.2464,
+   "stations": 90,
+   "heightRangeM": 294,
+   "slope": 0.214
+  }
+ },
+ {
+  "id": "chongqing",
+  "name": "Chongqing",
+  "country": "China",
+  "group": "eastAsia",
+  "center": [
+   106.57337,
+   29.56011
+  ],
+  "english": {
+   "score": 466
+  },
+  "crime": 22.14,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4721.1455,
+   "waterKm2": 40.875,
+   "greenKm2": 120.7304,
+   "winding": 0.7313,
+   "population": 5484270.8929,
+   "stations": 164,
+   "heightRangeM": 294,
+   "slope": 0.152
+  }
+ },
+ {
+  "id": "taipeh",
+  "name": "Taipeh",
+  "country": "Taiwan",
+  "group": "eastAsia",
+  "center": [
+   121.51712,
+   25.04772
+  ],
+  "english": null,
+  "crime": 16.4,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4685.5784,
+   "waterKm2": 21.9792,
+   "greenKm2": 230.4496,
+   "winding": 0.7486,
+   "population": 5903280.3907,
+   "stations": 132,
+   "heightRangeM": 411,
+   "slope": 0.1526
+  }
+ },
+ {
+  "id": "osaka",
+  "name": "Osaka",
+  "country": "Japan",
+  "group": "eastAsia",
+  "center": [
+   135.50145,
+   34.69376
+  ],
+  "english": {
+   "score": 450
+  },
+  "crime": 32.5,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 11709.9085,
+   "waterKm2": 67.1816,
+   "greenKm2": 28.2505,
+   "winding": 0.5475,
+   "population": 5275717.5905,
+   "stations": 300,
+   "heightRangeM": 31,
+   "slope": 0.0255
+  }
+ },
+ {
+  "id": "peking",
+  "name": "Peking",
+  "country": "China",
+  "group": "eastAsia",
+  "center": [
+   116.39126,
+   39.90736
+  ],
+  "english": {
+   "score": 466
+  },
+  "crime": 25.3,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 6178.5648,
+   "waterKm2": 9.0367,
+   "greenKm2": 78.6564,
+   "winding": 0.2604,
+   "population": 7305081.0528,
+   "stations": 254,
+   "heightRangeM": 25,
+   "slope": 0.0257
+  }
+ },
+ {
+  "id": "kuala-lumpur",
+  "name": "Kuala Lumpur",
+  "country": "Malaysia",
+  "group": "southeastAsia",
+  "center": [
+   101.69424,
+   3.1517
+  ],
+  "english": {
+   "score": 574
+  },
+  "crime": 58.9,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 7272.4941,
+   "waterKm2": 9.8375,
+   "greenKm2": 136.8194,
+   "winding": 0.7709,
+   "population": 3827607.1573,
+   "stations": 141,
+   "heightRangeM": 215,
+   "slope": 0.1045
+  }
+ },
+ {
+  "id": "hanoi",
+  "name": "Hanoi",
+  "country": "Vietnam",
+  "group": "southeastAsia",
+  "center": [
+   105.85069,
+   21.0323
+  ],
+  "english": {
+   "score": 489
+  },
+  "crime": 33.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 5722.129,
+   "waterKm2": 58.7462,
+   "greenKm2": 46.5208,
+   "winding": 0.7233,
+   "population": 4508784.0163,
+   "stations": 49,
+   "heightRangeM": 10.0234,
+   "slope": 0.019
+  }
+ },
+ {
+  "id": "singapur",
+  "name": "Singapur",
+  "country": "Singapur",
+  "group": "southeastAsia",
+  "center": [
+   103.85146,
+   1.28354
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 22.3,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2803.5558,
+   "waterKm2": 277.858,
+   "greenKm2": 77.7193,
+   "winding": 0.783,
+   "population": 3163365.2818,
+   "stations": 141,
+   "heightRangeM": 44,
+   "slope": 0.0563
+  }
+ },
+ {
+  "id": "manila",
+  "name": "Manila",
+  "country": "Philippinen",
+  "group": "southeastAsia",
+  "center": [
+   120.98036,
+   14.59045
+  ],
+  "english": {
+   "score": 565
+  },
+  "crime": 64.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 5333.2563,
+   "waterKm2": 225.5116,
+   "greenKm2": 15.5146,
+   "winding": 0.7213,
+   "population": 9090557.3657,
+   "stations": 82,
+   "heightRangeM": 48,
+   "slope": 0.027
+  }
+ },
+ {
+  "id": "jakarta",
+  "name": "Jakarta",
+  "country": "Indonesien",
+  "group": "southeastAsia",
+  "center": [
+   106.82717,
+   -6.1754
+  ],
+  "english": {
+   "score": 469
+  },
+  "crime": 52.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 9942.6199,
+   "waterKm2": 90.3692,
+   "greenKm2": 19.4699,
+   "winding": 0.5967,
+   "population": 8674155.9076,
+   "stations": 71,
+   "heightRangeM": 30,
+   "slope": 0.023
+  }
+ },
+ {
+  "id": "mumbai",
+  "name": "Mumbai",
+  "country": "Indien",
+  "group": "southAsia",
+  "center": [
+   72.8562,
+   19.06
+  ],
+  "english": {
+   "score": 479
+  },
+  "crime": 43.9,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3762.3229,
+   "waterKm2": 257.1872,
+   "greenKm2": 30.8571,
+   "winding": 0.7703,
+   "population": 2977772.0235,
+   "stations": 114,
+   "heightRangeM": 51.9766,
+   "slope": 0.0424
+  }
+ },
+ {
+  "id": "neu-delhi",
+  "name": "Neu-Delhi",
+  "country": "Indien",
+  "group": "southAsia",
+  "center": [
+   77.21938,
+   28.63177
+  ],
+  "english": {
+   "score": 479
+  },
+  "crime": 59.2,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 10346.3571,
+   "waterKm2": 14.3534,
+   "greenKm2": 68.4445,
+   "winding": 0.6292,
+   "population": 13334681.7879,
+   "stations": 214,
+   "heightRangeM": 43,
+   "slope": 0.0244
+  }
+ },
+ {
+  "id": "bangalore",
+  "name": "Bangalore",
+  "country": "Indien",
+  "group": "southAsia",
+  "center": [
+   77.59008,
+   12.97679
+  ],
+  "english": {
+   "score": 479
+  },
+  "crime": 53.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 11753.6954,
+   "waterKm2": 17.1397,
+   "greenKm2": 64.7556,
+   "winding": 0.5718,
+   "population": 5075912.6597,
+   "stations": 85,
+   "heightRangeM": 96,
+   "slope": 0.0365
+  }
+ },
+ {
+  "id": "kathmandu",
+  "name": "Kathmandu",
+  "country": "Nepal",
+  "group": "southAsia",
+  "center": [
+   85.32058,
+   27.70832
+  ],
+  "english": {
+   "score": 518
+  },
+  "crime": 36.3,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4553.0048,
+   "waterKm2": 2.0128,
+   "greenKm2": 152.0593,
+   "winding": 0.9188,
+   "population": 2864298.9708,
+   "stations": 0,
+   "heightRangeM": 831,
+   "slope": 0.232
+  }
+ },
+ {
+  "id": "montreal",
+  "name": "Montreal",
+  "country": "Kanada",
+  "group": "northAmerica",
+  "center": [
+   -73.56981,
+   45.50318
+  ],
+  "english": {
+   "native": true,
+   "note": "Alltagssprache ist Französisch"
+  },
+  "crime": 32.8,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 5876.5351,
+   "waterKm2": 88.0841,
+   "greenKm2": 67.6232,
+   "winding": 0.3192,
+   "population": 2129896.7298,
+   "stations": 92,
+   "heightRangeM": 51.1133,
+   "slope": 0.0124
+  }
+ },
+ {
+  "id": "vancouver",
+  "name": "Vancouver",
+  "country": "Kanada",
+  "group": "northAmerica",
+  "center": [
+   -123.12067,
+   49.28276
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 42.8,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3330.008,
+   "waterKm2": 147.8464,
+   "greenKm2": 154.0735,
+   "winding": 0.2736,
+   "population": 1200844.2753,
+   "stations": 38,
+   "heightRangeM": 703.5234,
+   "slope": 0.1294
+  }
+ },
+ {
+  "id": "ottawa",
+  "name": "Ottawa",
+  "country": "Kanada",
+  "group": "northAmerica",
+  "center": [
+   -75.69011,
+   45.42088
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 30.3,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3660.6674,
+   "waterKm2": 43.7217,
+   "greenKm2": 192.1233,
+   "winding": 0.4894,
+   "population": 882032.2934,
+   "stations": 36,
+   "heightRangeM": 74,
+   "slope": 0.0252
+  }
+ },
+ {
+  "id": "buenos-aires",
+  "name": "Buenos Aires",
+  "country": "Argentinien",
+  "group": "latinAmerica",
+  "center": [
+   -58.38163,
+   -34.60371
+  ],
+  "english": {
+   "score": 563
+  },
+  "crime": 62.8,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4872.7758,
+   "waterKm2": 246.4119,
+   "greenKm2": 31.8208,
+   "winding": 0.3529,
+   "population": 3859531.6818,
+   "stations": 139,
+   "heightRangeM": 30,
+   "slope": 0.0269
+  }
+ },
+ {
+  "id": "santiago-de-chile",
+  "name": "Santiago de Chile",
+  "country": "Chile",
+  "group": "latinAmerica",
+  "center": [
+   -70.65128,
+   -33.43742
+  ],
+  "english": {
+   "score": 521
+  },
+  "crime": 64.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 8877.2166,
+   "waterKm2": 1.6257,
+   "greenKm2": 98.2012,
+   "winding": 0.4844,
+   "population": 4837511.7281,
+   "stations": 120,
+   "heightRangeM": 422,
+   "slope": 0.0752
+  }
+ },
+ {
+  "id": "medellin",
+  "name": "Medellín",
+  "country": "Kolumbien",
+  "group": "latinAmerica",
+  "center": [
+   -75.56814,
+   6.25002
+  ],
+  "english": {
+   "score": 481
+  },
+  "crime": 53.9,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4070.1674,
+   "waterKm2": 1.2898,
+   "greenKm2": 119.9613,
+   "winding": 0.8399,
+   "population": 4192288.4628,
+   "stations": 31,
+   "heightRangeM": 1141,
+   "slope": 0.2341
+  }
+ },
+ {
+  "id": "mexiko-stadt",
+  "name": "Mexiko-Stadt",
+  "country": "Mexiko",
+  "group": "latinAmerica",
+  "center": [
+   -99.1332,
+   19.43265
+  ],
+  "english": {
+   "score": 431
+  },
+  "crime": 66.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 10821.3801,
+   "waterKm2": 7.4679,
+   "greenKm2": 53.8136,
+   "winding": 0.491,
+   "population": 7494082.9164,
+   "stations": 180,
+   "heightRangeM": 157,
+   "slope": 0.0444
+  }
+ },
+ {
+  "id": "montevideo",
+  "name": "Montevideo",
+  "country": "Uruguay",
+  "group": "latinAmerica",
+  "center": [
+   -56.19976,
+   -34.90648
+  ],
+  "english": {
+   "score": 547
+  },
+  "crime": 57,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2782.3031,
+   "waterKm2": 296.3739,
+   "greenKm2": 12.3526,
+   "winding": 0.5256,
+   "population": 1207245.6158,
+   "stations": 7,
+   "heightRangeM": 47,
+   "slope": 0.0358
+  }
+ },
+ {
+  "id": "rio-de-janeiro",
+  "name": "Rio de Janeiro",
+  "country": "Brasilien",
+  "group": "latinAmerica",
+  "center": [
+   -43.17568,
+   -22.9109
+  ],
+  "english": {
+   "score": 469
+  },
+  "crime": 75.2,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3149.2563,
+   "waterKm2": 256.7378,
+   "greenKm2": 99.1076,
+   "winding": 0.8264,
+   "population": 2010037.925,
+   "stations": 68,
+   "heightRangeM": 353,
+   "slope": 0.1658
+  }
+ },
+ {
+  "id": "lima",
+  "name": "Lima",
+  "country": "Peru",
+  "group": "latinAmerica",
+  "center": [
+   -77.03111,
+   -12.04758
+  ],
+  "english": {
+   "score": 523
+  },
+  "crime": 70.2,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 8184.1283,
+   "waterKm2": 78.966,
+   "greenKm2": 47.456,
+   "winding": 0.6448,
+   "population": 6519585.7214,
+   "stations": 28,
+   "heightRangeM": 505,
+   "slope": 0.1037
+  }
+ },
+ {
+  "id": "panama-stadt",
+  "name": "Panama-Stadt",
+  "country": "Panama",
+  "group": "latinAmerica",
+  "center": [
+   -79.53418,
+   8.97145
+  ],
+  "english": {
+   "score": 485
+  },
+  "crime": 46.3,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2025.1526,
+   "waterKm2": 237.1253,
+   "greenKm2": 135.2151,
+   "winding": 0.8021,
+   "population": 800175.7697,
+   "stations": 24,
+   "heightRangeM": 151,
+   "slope": 0.1034
+  }
+ },
+ {
+  "id": "la-paz",
+  "name": "La Paz",
+  "country": "Bolivien",
+  "group": "latinAmerica",
+  "center": [
+   -68.13356,
+   -16.49571
+  ],
+  "english": {
+   "score": 522
+  },
+  "crime": 59.65,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 5820.9519,
+   "waterKm2": 1.7619,
+   "greenKm2": 17.0777,
+   "winding": 0.6373,
+   "population": 1797697.065,
+   "stations": 0,
+   "heightRangeM": 1185,
+   "slope": 0.1942
+  }
+ },
+ {
+  "id": "havanna",
+  "name": "Havanna",
+  "country": "Kuba",
+  "group": "latinAmerica",
+  "center": [
+   -82.35868,
+   23.13747
+  ],
+  "english": {
+   "score": 507
+  },
+  "crime": 35.06,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2812.9808,
+   "waterKm2": 260.7198,
+   "greenKm2": 50.6783,
+   "winding": 0.6724,
+   "population": 1697359.2598,
+   "stations": 37,
+   "heightRangeM": 81,
+   "slope": 0.0382
+  }
+ },
+ {
+  "id": "caracas",
+  "name": "Caracas",
+  "country": "Venezuela",
+  "group": "latinAmerica",
+  "center": [
+   -66.91463,
+   10.506
+  ],
+  "english": {
+   "score": 519
+  },
+  "crime": 81.4,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3064.9385,
+   "waterKm2": 20.9498,
+   "greenKm2": 201.0309,
+   "winding": 0.8566,
+   "population": 2094610.331,
+   "stations": 51,
+   "heightRangeM": 1744,
+   "slope": 0.3358
+  }
+ },
+ {
+  "id": "casablanca",
+  "name": "Casablanca",
+  "country": "Marokko",
+  "group": "africa",
+  "center": [
+   -7.62003,
+   33.59451
+  ],
+  "english": {
+   "score": 492
+  },
+  "crime": 55.3,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4842.9167,
+   "waterKm2": 249.9889,
+   "greenKm2": 21.3362,
+   "winding": 0.6521,
+   "population": 3745796.9438,
+   "stations": 9,
+   "heightRangeM": 140,
+   "slope": 0.0358
+  }
+ },
+ {
+  "id": "marrakesch",
+  "name": "Marrakesch",
+  "country": "Marokko",
+  "group": "africa",
+  "center": [
+   -7.98892,
+   31.62583
+  ],
+  "english": {
+   "score": 492
+  },
+  "crime": 44.96,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3622.338,
+   "waterKm2": 0.8973,
+   "greenKm2": 42.3617,
+   "winding": 0.7131,
+   "population": 562846.9678,
+   "stations": 2,
+   "heightRangeM": 161,
+   "slope": 0.018
+  }
+ },
+ {
+  "id": "tanger",
+  "name": "Tanger",
+  "country": "Marokko",
+  "group": "africa",
+  "center": [
+   -5.81309,
+   35.7843
+  ],
+  "english": {
+   "score": 492
+  },
+  "crime": 46.84,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2335.9704,
+   "waterKm2": 234.6602,
+   "greenKm2": 89.3955,
+   "winding": 0.9061,
+   "population": 257208.0585,
+   "stations": 3,
+   "heightRangeM": 222.2539,
+   "slope": 0.1053
+  }
+ },
+ {
+  "id": "kairo",
+  "name": "Kairo",
+  "country": "Ägypten",
+  "group": "africa",
+  "center": [
+   31.23575,
+   30.04439
+  ],
+  "english": {
+   "score": 452
+  },
+  "crime": 49.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 11803.8979,
+   "waterKm2": 18.0962,
+   "greenKm2": 9.7545,
+   "winding": 0.6016,
+   "population": 15712457.5002,
+   "stations": 89,
+   "heightRangeM": 149,
+   "slope": 0.0399
+  }
+ },
+ {
+  "id": "kapstadt",
+  "name": "Kapstadt",
+  "country": "Südafrika",
+  "group": "africa",
+  "center": [
+   18.42367,
+   -33.92538
+  ],
+  "english": {
+   "score": 588
+  },
+  "crime": 73.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2940.4054,
+   "waterKm2": 255.8105,
+   "greenKm2": 28.2641,
+   "winding": 0.5995,
+   "population": 1241622.16,
+   "stations": 46,
+   "heightRangeM": 430,
+   "slope": 0.1276
+  }
+ },
+ {
+  "id": "dakar",
+  "name": "Dakar",
+  "country": "Senegal",
+  "group": "africa",
+  "center": [
+   -17.43206,
+   14.66953
+  ],
+  "english": {
+   "score": 440
+  },
+  "crime": 46.99,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2473.6608,
+   "waterKm2": 436.451,
+   "greenKm2": 2.339,
+   "winding": 0.7469,
+   "population": 2080124.6946,
+   "stations": 8,
+   "heightRangeM": 24,
+   "slope": 0.0258
+  }
+ },
+ {
+  "id": "nairobi",
+  "name": "Nairobi",
+  "country": "Kenia",
+  "group": "africa",
+  "center": [
+   36.81728,
+   -1.289
+  ],
+  "english": {
+   "score": 582
+  },
+  "crime": 58.8,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4131.0425,
+   "waterKm2": 1.8002,
+   "greenKm2": 206.5193,
+   "winding": 0.7177,
+   "population": 4565983.2866,
+   "stations": 20,
+   "heightRangeM": 263,
+   "slope": 0.0498
+  }
+ },
+ {
+  "id": "addis-abeba",
+  "name": "Addis Abeba",
+  "country": "Äthiopien",
+  "group": "africa",
+  "center": [
+   38.76063,
+   9.01023
+  ],
+  "english": {
+   "score": 506
+  },
+  "crime": 49.56,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 6979.5897,
+   "waterKm2": 0.3137,
+   "greenKm2": 89.651,
+   "winding": 0.8529,
+   "population": 4542711.1548,
+   "stations": 40,
+   "heightRangeM": 753,
+   "slope": 0.104
+  }
+ },
+ {
+  "id": "daressalam",
+  "name": "Daressalam",
+  "country": "Tansania",
+  "group": "africa",
+  "center": [
+   39.28036,
+   -6.81608
+  ],
+  "english": {
+   "score": 477
+  },
+  "crime": 55.35,
+  "crimeNote": "wenige Angaben",
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3843.7616,
+   "waterKm2": 187.7462,
+   "greenKm2": 17.2229,
+   "winding": 0.8648,
+   "population": 2737578.7803,
+   "stations": 17,
+   "heightRangeM": 88,
+   "slope": 0.0366
+  }
+ },
+ {
+  "id": "baku",
+  "name": "Baku",
+  "country": "Aserbaidschan",
+  "group": "middleEast",
+  "center": [
+   49.8328,
+   40.37559
+  ],
+  "english": {
+   "score": 451
+  },
+  "crime": 29.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3542.7007,
+   "waterKm2": 165.6986,
+   "greenKm2": 19.6832,
+   "winding": 0.6495,
+   "population": 1933642.4304,
+   "stations": 48,
+   "heightRangeM": 167,
+   "slope": 0.0756
+  }
+ },
+ {
+  "id": "almaty",
+  "name": "Almaty",
+  "country": "Kasachstan",
+  "group": "middleEast",
+  "center": [
+   76.94573,
+   43.23639
+  ],
+  "english": {
+   "score": 424
+  },
+  "crime": 52.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 3610.9157,
+   "waterKm2": 1.9883,
+   "greenKm2": 224.588,
+   "winding": 0.5324,
+   "population": 2009550.8081,
+   "stations": 17,
+   "heightRangeM": 1136,
+   "slope": 0.157
+  }
+ },
+ {
+  "id": "astana",
+  "name": "Astana",
+  "country": "Kasachstan",
+  "group": "middleEast",
+  "center": [
+   71.43047,
+   51.12828
+  ],
+  "english": {
+   "score": 424
+  },
+  "crime": 33.3,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 1973.7849,
+   "waterKm2": 36.0496,
+   "greenKm2": 98.303,
+   "winding": 0.3395,
+   "population": 1366559.9827,
+   "stations": 23,
+   "heightRangeM": 35,
+   "slope": 0.0104
+  }
+ },
+ {
+  "id": "riad",
+  "name": "Riad",
+  "country": "Saudi-Arabien",
+  "group": "middleEast",
+  "center": [
+   46.71601,
+   24.63892
+  ],
+  "english": {
+   "score": 406
+  },
+  "crime": 24.5,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 9356.7688,
+   "waterKm2": 0.9212,
+   "greenKm2": 20.8706,
+   "winding": 0.3254,
+   "population": 3305792.6504,
+   "stations": 78,
+   "heightRangeM": 112,
+   "slope": 0.039
+  }
+ },
+ {
+  "id": "tiflis",
+  "name": "Tiflis",
+  "country": "Georgien",
+  "group": "middleEast",
+  "center": [
+   44.80145,
+   41.69346
+  ],
+  "english": {
+   "score": 540
+  },
+  "crime": 26.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2609.6346,
+   "waterKm2": 18.2757,
+   "greenKm2": 244.4568,
+   "winding": 0.6897,
+   "population": 1049498.6939,
+   "stations": 36,
+   "heightRangeM": 727,
+   "slope": 0.1321
+  }
+ },
+ {
+  "id": "beirut",
+  "name": "Beirut",
+  "country": "Libanon",
+  "group": "middleEast",
+  "center": [
+   35.50256,
+   33.88923
+  ],
+  "english": {
+   "score": 448
+  },
+  "crime": 46.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2851.0442,
+   "waterKm2": 326.5363,
+   "greenKm2": 47.6176,
+   "winding": 0.8443,
+   "population": 2015467.9764,
+   "stations": 0,
+   "heightRangeM": 594,
+   "slope": 0.2018
+  }
+ },
+ {
+  "id": "sydney",
+  "name": "Sydney",
+  "country": "Australien",
+  "group": "oceania",
+  "center": [
+   151.20618,
+   -33.8732
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 33.7,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 4320.81,
+   "waterKm2": 180.4697,
+   "greenKm2": 73.5477,
+   "winding": 0.6317,
+   "population": 1646031.58,
+   "stations": 109,
+   "heightRangeM": 90,
+   "slope": 0.073
+  }
+ },
+ {
+  "id": "auckland",
+  "name": "Auckland",
+  "country": "Neuseeland",
+  "group": "oceania",
+  "center": [
+   174.7626,
+   -36.8524
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 47.1,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2792.694,
+   "waterKm2": 211.0122,
+   "greenKm2": 83.587,
+   "winding": 0.7588,
+   "population": 892572.3532,
+   "stations": 33,
+   "heightRangeM": 75.1641,
+   "slope": 0.0499
+  }
+ },
+ {
+  "id": "christchurch",
+  "name": "Christchurch",
+  "country": "Neuseeland",
+  "group": "oceania",
+  "center": [
+   172.63584,
+   -43.53055
+  ],
+  "english": {
+   "native": true
+  },
+  "crime": 44.6,
+  "stats": {
+   "areaKm2": 549.302,
+   "roadKm": 2305.4833,
+   "waterKm2": 102.1753,
+   "greenKm2": 132.9494,
+   "winding": 0.5703,
+   "population": 397388.4558,
+   "stations": 2,
+   "heightRangeM": 242.1875,
+   "slope": 0.0655
+  }
+ }
+]
