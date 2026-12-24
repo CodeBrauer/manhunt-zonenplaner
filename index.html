@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Manhunt Zonenplaner: Spielfelder vergleichen und planen</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:title" content="Manhunt Zonenplaner: Spielfelder vergleichen und planen" />
+    <meta
+      property="og:description"
+      content="Die Startzonen aus Wien, Bangkok, New York und Saigon auf einer Karte. Leg sie über jede Stadt der Welt und plane das nächste Spielfeld."
+    />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Die Spielfelder aus Wien, Bangkok, New York und Saigon im selben Maßstab"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="description"
+      content="Die Startzonen aus Wien, Bangkok, New York und Saigon auf einer Karte. Leg sie über jede Stadt der Welt und plane das nächste Spielfeld."
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div id="map" role="application" aria-label="Karte"></div>
+    <p id="loading" role="status">Karte wird geladen …</p>
+    <div id="panel" class="panel">
+      <main id="controls">
+        <header>
+          <h1>Manhunt Zonen<em>planer</em></h1>
+          <p>Inoffizielles Fanprojekt</p>
+          <nav class="menu" aria-label="Hauptmenü">
+            <a href="index.html" aria-current="page">Karte</a
+            ><a href="vergleich.html">Städtevergleich</a><a href="info.html">Info &amp; FAQ</a>
+          </nav>
+        </header>
+
+        <div class="switch" role="group" aria-label="Ansicht">
+          <button type="button" data-mode="seasons">Staffeln</button>
+          <button type="button" data-mode="plan">Planen</button>
+        </div>
+
+        <section id="seasons-view">
+          <h2 class="sr">Staffeln</h2>
+          <div id="cities" class="buttons" role="group" aria-label="Staffel"></div>
+          <fieldset id="places"><legend>Einblenden</legend></fieldset>
+        </section>
+
+        <section id="plan-view" hidden>
+          <label for="ideas">Ideen aus der Community</label>
+          <select id="ideas"></select>
+          <form id="search">
+            <label for="query">Oder Stadt suchen</label>
+            <div class="row">
+              <input id="query" type="search" placeholder="z. B. Lissabon" autocomplete="off" />
+              <button type="submit">Suchen</button>
+            </div>
+          </form>
+          <ul id="results" aria-live="polite"></ul>
+
+          <h2>Altes Spielfeld drüberlegen</h2>
+          <div id="templates" class="buttons" role="group" aria-label="Altes Spielfeld"></div>
+          <div id="overlay-tools" hidden>
+            <label for="rotation"
+              >Drehen <output id="rotation-value" for="rotation">0°</output></label
+            >
+            <input id="rotation" type="range" min="0" max="359" step="1" value="0" />
+            <p class="hint">Verschieben kannst du das Feld am runden Griff in der Mitte.</p>
+            <div class="buttons">
+              <button type="button" id="fetch-overlay">In die Kartenmitte</button>
+              <button type="button" id="adopt">Als eigene Zone bearbeiten</button>
+              <button type="button" id="remove-overlay">Entfernen</button>
+            </div>
+          </div>
+
+          <h2>Eigene Zone</h2>
+          <div class="buttons">
+            <button type="button" id="draw" aria-pressed="false">Zone zeichnen</button>
+            <button type="button" id="corners" aria-pressed="false" hidden>Ecken löschen</button>
+            <button type="button" id="delete-zone" hidden>Zone löschen</button>
+            <button type="button" id="undo-delete" hidden>Löschen rückgängig machen</button>
+          </div>
+          <p id="draw-hint" class="hint" hidden>
+            Klick die Ecken nacheinander an. Ein Klick auf den ersten oder letzten Punkt schließt
+            die Zone.
+          </p>
+          <p id="edit-hint" class="hint" hidden>Klick die Zone an und zieh an den Punkten.</p>
+          <p id="corner-hint" class="hint" role="status" hidden>
+            Tippe auf die Ecken, die weg sollen. Drei Ecken bleiben immer übrig.
+          </p>
+        </section>
+
+        <fieldset>
+          <legend class="sr">Verkehr</legend>
+          <label><input type="checkbox" id="transit" /><span>ÖPNV anzeigen</span></label>
+          <ul id="transit-legend"></ul>
+          <p id="transit-hint" class="hint" aria-live="polite"></p>
+        </fieldset>
+      </main>
+
+      <aside id="values" aria-labelledby="stats-title">
+        <h2 id="stats-title">Werte</h2>
+        <dl id="stats"></dl>
+        <p id="stats-hint" class="hint" aria-live="polite"></p>
+        <progress id="progress" max="1" value="0" aria-label="Berechnung" hidden></progress>
+        <div class="buttons">
+          <button type="button" id="calculate" class="primary" hidden>Werte berechnen</button>
+          <button type="button" id="compare">Alle vergleichen</button>
+          <button type="button" id="share" hidden>Link kopieren</button>
+        </div>
+        <div id="report" hidden>
+          <p class="hint">
+            Klappt es immer noch nicht? Dann hilft ein Fehlerbericht. Er enthält deinen Plan, die
+            Uhrzeit und deinen Browser. Auf GitHub und Reddit ist er öffentlich.
+          </p>
+          <button type="button" id="copy-report">Fehlerbericht kopieren</button>
+          <a id="mail-report" href="mailto:hello@codebrauer.com">Per E-Mail melden</a>
+          <a id="issue-report" target="_blank" rel="noopener" hidden>Als GitHub-Issue melden</a>
+          <a id="report-link" hidden>Auf Reddit melden</a>
+        </div>
+      </aside>
+
+      <footer class="legal">
+        <a href="info.html#kontakt">Kontakt</a
+        ><a href="https://gabrielw.de/impressum.html">Impressum</a
+        ><a href="datenschutz.html">Datenschutz</a>
+      </footer>
+    </div>
+
+    <dialog id="comparison-dialog" class="panel" aria-labelledby="comparison-title">
+      <form method="dialog">
+        <h2 id="comparison-title">Vergleich</h2>
+        <button>Schließen</button>
+      </form>
+      <div class="scroll" tabindex="0" role="region" aria-labelledby="comparison-title">
+        <table id="comparison"></table>
+      </div>
+      <p class="hint">
+        Alle Werte sind mit derselben Methode berechnet. Einwohnerzahlen sind Schätzungen.
+        <a href="info.html#werte">So wird gerechnet</a>
+      </p>
+    </dialog>
+  </body>
+</html>

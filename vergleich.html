@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Städtevergleich – Manhunt Zonenplaner</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:title" content="Städtevergleich – Manhunt Zonenplaner" />
+    <meta
+      property="og:description"
+      content="Die vier Manhunt-Städte und rund 90 Ideen aus der Community im direkten Vergleich."
+    />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Die Spielfelder aus Wien, Bangkok, New York und Saigon im selben Maßstab"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="description"
+      content="Die vier Manhunt-Städte und rund 90 Ideen aus der Community im direkten Vergleich."
+    />
+    <script type="module" src="/src/compare.js"></script>
+  </head>
+  <body class="backdrop">
+    <header class="site-head">
+      <h1>Städte<em>vergleich</em></h1>
+      <nav class="menu" aria-label="Hauptmenü">
+        <a href="index.html">Karte</a
+        ><a href="vergleich.html" aria-current="page">Städtevergleich</a
+        ><a href="info.html">Info &amp; FAQ</a>
+      </nav>
+    </header>
+    <main>
+      <section id="two" aria-labelledby="two-title">
+        <h2 id="two-title">Zwei Orte im Vergleich</h2>
+        <div class="picker">
+          <div class="field">
+            <label for="place-a">Erster Ort</label
+            ><select id="place-a"></select>
+          </div>
+          <button type="button" id="swap">Tauschen</button>
+          <div class="field">
+            <label for="place-b">Zweiter Ort</label
+            ><select id="place-b"></select>
+          </div>
+        </div>
+        <p id="map-error" class="hint" hidden>
+          Die Karten sind gerade nicht erreichbar. Die Werte darunter stimmen trotzdem.
+        </p>
+        <div class="maps">
+          <div id="map-a" role="application" aria-label="Karte erster Ort"></div>
+          <div id="map-b" role="application" aria-label="Karte zweiter Ort"></div>
+        </div>
+        <p class="hint">
+          Beide Karten haben denselben Maßstab. Städte ohne Staffel werden in einem Kreis von 550
+          km² um das Zentrum gemessen, so groß wie ein durchschnittliches Spielfeld.
+        </p>
+        <a id="planner" class="action" hidden></a>
+        <table id="duel"></table>
+        <p class="hint">
+          Der längere Balken gehört zum größeren Wert. Das Häkchen und Grün zeigen, was laut
+          Community besser fürs Spiel ist.
+        </p>
+      </section>
+
+      <section aria-labelledby="all-title">
+        <h2 id="all-title">Alle Städte</h2>
+        <p class="hint">
+          Grün heißt: laut Community gut fürs Spiel, rot heißt: eher schlecht. Gefärbt wird nach der
+          Platzierung unter allen Städten. Ob mehr oder weniger besser ist, steht im Spaltenkopf.
+          Werte ohne Farbe sind neutral. <a href="info.html#werte">So wird gerechnet</a>
+        </p>
+        <div class="picker">
+          <label
+            >Region
+            <select id="group">
+              <option value="">Alle Regionen</option>
+            </select></label
+          >
+          <label>Stadt oder Land <input id="filter" type="search" autocomplete="off" /></label>
+          <span id="count" class="hint" role="status"></span>
+        </div>
+        <div class="scroll" tabindex="0" role="region" aria-label="Tabelle aller Städte">
+          <table id="all"></table>
+        </div>
+        <p class="hint">
+          Englisch: <a href="https://www.ef.com/wwen/epi/">EF English Proficiency Index 2026</a>,
+          Wert des Landes. Crime Index:
+          <a href="https://www.numbeo.com/crime/rankings_current.jsp">Numbeo.com</a>, Stand
+          24.12.2026, eine Umfrage unter Nutzern und keine Polizeistatistik.
+        </p>
+      </section>
+    </main>
+    <footer class="legal">
+      <span>Inoffizielles Fanprojekt</span><a href="info.html#kontakt">Kontakt</a
+      ><a href="https://gabrielw.de/impressum.html">Impressum</a
+      ><a href="datenschutz.html">Datenschutz</a>
+    </footer>
+  </body>
+</html>

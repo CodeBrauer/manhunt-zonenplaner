@@ -1,0 +1,218 @@
+:root {
+  --ground: #151412;
+  --raised: #261c14;
+  --line: #6a4526;
+  --text: #f8f2e8;
+  --field-line: #a8744a;
+  --muted: #cbbaa7;
+  --focus: #7fd6ff;
+  --accent: #ff8a2b;
+  --on-accent: #1a0f05;
+  --glow: 0 0 18px rgb(255 122 20 / 38%);
+  --panel: linear-gradient(#2a1a0d, var(--ground) 150px);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+  font:
+    15px/1.5 'Montserrat Variable',
+    system-ui,
+    sans-serif;
+}
+h1,
+h2,
+h3,
+.title {
+  margin: 0;
+  font-family: 'Archivo Variable', 'Arial Black', sans-serif;
+  font-stretch: 125%;
+  font-weight: 850;
+  line-height: 1.12;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+h1 em,
+.title em {
+  font-style: normal;
+  color: var(--accent);
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+[hidden] {
+  display: none !important;
+}
+
+/* Two cut corners. Browsers without corner-shape show them rounded. */
+.cut,
+button,
+select,
+input[type='search'] {
+  border-radius: 9px 0;
+  corner-shape: bevel;
+}
+
+button,
+select,
+input[type='search'] {
+  font: inherit;
+  color: var(--text);
+  background: var(--raised);
+  border: 1px solid var(--line);
+  min-height: 42px;
+  max-width: 100%;
+  padding: 7px 13px;
+}
+button {
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover,
+select:hover {
+  border-color: var(--accent);
+}
+button[aria-pressed='true'],
+.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--accent);
+  border-radius: 18px 0;
+  corner-shape: bevel;
+  box-shadow: var(--glow);
+}
+
+select,
+input[type='search'] {
+  border-color: var(--field-line);
+}
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.badge {
+  flex: none;
+  display: inline-block;
+  white-space: nowrap;
+  padding: 1px 6px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--accent);
+  border: 1px solid currentcolor;
+  border-radius: 3px;
+}
+button[aria-pressed='true'] .badge {
+  color: inherit;
+}
+
+/* Main menu, the same on every page. */
+.menu {
+  display: flex;
+  border: 1px solid var(--field-line);
+  border-radius: 9px 0;
+  corner-shape: bevel;
+  background: var(--raised);
+  overflow: hidden;
+}
+.menu a {
+  flex: 1 1 auto;
+  display: grid;
+  place-items: center;
+  min-height: 42px;
+  padding: 6px 9px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.menu a + a {
+  border-left: 1px solid var(--field-line);
+}
+.menu a:hover {
+  color: var(--accent);
+}
+.menu a[aria-current] {
+  background: var(--text);
+  color: var(--on-accent);
+}
+.menu a:focus-visible {
+  outline-offset: -4px;
+}
+.site-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+.site-head .menu a {
+  padding-inline: 18px;
+}
+
+@media (max-width: 760px), (pointer: coarse) {
+  button,
+  select,
+  input[type='search'],
+  .menu a,
+  .ts-wrapper .ts-control,
+  .ts-dropdown .option {
+    min-height: 44px;
+  }
+}
+@media (max-width: 760px) {
+  .site-head .menu {
+    width: 100%;
+  }
+  .site-head .menu a {
+    padding-inline: 8px;
+  }
+}
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+  margin-top: 14px;
+  font-size: 14px;
+}
+.legal :is(a, span) {
+  padding: 8px 0;
+  color: var(--muted);
+}
+
+/* Glowing backdrop of the text pages. */
+.backdrop {
+  background:
+    radial-gradient(120% 620px at 50% 0, #a33f06, #4a2006 45%, transparent 100%) no-repeat,
+    var(--ground);
+}

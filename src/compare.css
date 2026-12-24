@@ -1,0 +1,295 @@
+@import './base.css';
+
+:root {
+  --good: #1c7a43;
+  --bad: #a12a2a;
+  --bar-good: #4fbf7c;
+  --bar-bad: #f0685c;
+}
+
+body {
+  padding: 24px clamp(16px, 3vw, 40px) 48px;
+}
+header {
+  margin-bottom: 28px;
+}
+h1 {
+  font-size: clamp(27px, 7vw, 46px);
+}
+h2 {
+  font-size: clamp(20px, 5vw, 26px);
+}
+.hint a {
+  color: var(--text);
+}
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 48px;
+}
+section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  min-width: 0;
+  justify-items: start;
+}
+.hint {
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+  max-width: 78ch;
+}
+
+.picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+}
+.picker .field {
+  width: 230px;
+}
+.picker .field label {
+  display: block;
+  margin-bottom: 4px;
+}
+.picker label {
+  display: grid;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.action {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 12px 0;
+  corner-shape: bevel;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.maps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+.maps > div {
+  height: min(52vh, 480px);
+  border: 1px solid var(--accent);
+  border-radius: 18px 0;
+  corner-shape: bevel;
+  box-shadow: var(--glow);
+  overflow: hidden;
+  background: #f1f1ef;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+th,
+td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+th:first-child {
+  text-align: left;
+}
+td small,
+th small {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 13px;
+}
+td small {
+  color: var(--text);
+}
+#duel {
+  width: min(960px, 100%);
+  table-layout: fixed;
+  border-spacing: 0 6px;
+}
+#duel :is(th, td) {
+  padding: 9px 14px;
+  border: 0;
+  background: rgb(255 226 200 / 15%);
+  vertical-align: middle;
+}
+#duel thead :is(th, td) {
+  background: rgb(255 226 200 / 32%);
+  font-size: 17px;
+  vertical-align: top;
+}
+#duel thead .badge {
+  color: var(--text);
+}
+#duel thead small {
+  color: var(--text);
+  font-size: 13px;
+}
+#duel :is(th, td):first-child {
+  width: 25%;
+  border-radius: 9px 0 0 9px;
+}
+#duel :is(th, td):last-child {
+  width: 21%;
+  border-radius: 0 9px 9px 0;
+}
+#duel tbody th {
+  font-weight: 500;
+}
+#duel td {
+  font-weight: 700;
+}
+/* The bars of both places grow away from the line between them. */
+#duel .side + .side {
+  text-align: left;
+  padding-left: 5px;
+}
+#duel .side:has(+ .side) {
+  padding-right: 5px;
+}
+#duel .side + .side .value {
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+}
+.value {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+}
+.bar {
+  height: 8px;
+  min-width: 2px;
+  margin: 5px 0 0 auto;
+  background: var(--muted);
+}
+.side + .side .bar {
+  margin-left: 0;
+}
+.good .bar {
+  background: var(--bar-good);
+}
+.bad .bar {
+  background: var(--bar-bad);
+}
+.check {
+  flex: none;
+  width: 15px;
+  height: 15px;
+}
+.check svg {
+  display: block;
+  fill: none;
+  stroke: var(--bar-good);
+  stroke-width: 3;
+}
+
+.scroll {
+  width: 100%;
+  max-height: 82vh;
+  overflow: auto;
+  border: 1px solid var(--accent);
+  background: var(--ground);
+}
+#all {
+  min-width: 100%;
+}
+#all th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--ground);
+  border-right: 1px solid var(--line);
+}
+#all thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--raised);
+  padding: 0;
+  vertical-align: bottom;
+}
+#all thead th:first-child {
+  z-index: 3;
+  background: var(--raised);
+}
+#all thead button {
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  text-align: inherit;
+  font-size: 14px;
+}
+#all thead [aria-sort] button {
+  color: var(--accent);
+  font-weight: 600;
+}
+#all thead [aria-sort='ascending'] .label::after {
+  content: ' ↑';
+}
+#all thead [aria-sort='descending'] .label::after {
+  content: ' ↓';
+}
+#all td {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .maps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  h1 {
+    font-size: 6.8vw;
+  }
+  h2 {
+    font-size: 5.2vw;
+  }
+  .picker .field {
+    flex: 1 1 100%;
+  }
+  #duel,
+  #duel :is(thead, tbody) {
+    display: block;
+  }
+  #duel tr {
+    display: grid;
+    grid-template: 'label difference' 'first second' / 1fr 1fr;
+    margin-bottom: 7px;
+    background: rgb(255 226 200 / 15%);
+    border-radius: 9px;
+  }
+  #duel thead tr {
+    background: rgb(255 226 200 / 32%);
+  }
+  #duel :is(th, td),
+  #duel thead :is(th, td) {
+    width: auto !important;
+    padding: 8px 12px;
+    background: none;
+    font-size: 14px;
+  }
+  #duel :is(th, td):first-child {
+    grid-area: label;
+  }
+  #duel .difference {
+    grid-area: difference;
+  }
+  .maps > div {
+    height: 38vh;
+  }
+  th,
+  td {
+    padding: 7px 9px;
+  }
+}
