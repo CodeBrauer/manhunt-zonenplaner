@@ -216,3 +216,45 @@ button[aria-pressed='true'] .badge {
     radial-gradient(120% 620px at 50% 0, #a33f06, #4a2006 45%, transparent 100%) no-repeat,
     var(--ground);
 }
+
+/* Info button and explanation of a value. */
+.metric-info {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  min-height: 28px;
+  margin: -6px 0;
+  padding: 0;
+  vertical-align: middle;
+  background: none;
+  border: 0;
+}
+.metric-info svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+.metric-info:is(:hover, :focus-visible) svg {
+  stroke: var(--accent);
+}
+.metric-popover {
+  position: fixed;
+  inset: auto;
+  width: min(300px, calc(100vw - 16px));
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--accent);
+  background: var(--raised);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  text-align: left;
+  white-space: normal;
+}
+.metric-popover p {
+  margin: 4px 0 0;
+}

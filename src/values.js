@@ -2,6 +2,7 @@ import { createCalculation } from './calculation.js';
 import { CITIES, METRICS, hasValue } from './config.js';
 import { $, element } from './dom.js';
 import { areaKm2 } from './geo.js';
+import { metricInfo } from './metric-info.js';
 import { MAX_AREA_KM2 } from './stats.js';
 
 const PANEL_METRICS = METRICS.filter(({ inPanel }) => inPanel);
@@ -41,7 +42,7 @@ export function createValues({ seasonStats, getTarget, onChange }) {
         const row = element(
           'div',
           {},
-          element('dt', { textContent: metric.label }),
+          element('dt', {}, metric.label, ...metricInfo(metric)),
           element('dd', { textContent: metric.format(value) }),
         );
         if (compare) {
@@ -120,7 +121,6 @@ export function createValues({ seasonStats, getTarget, onChange }) {
       const stats = currentPlanStats(target)?.stats ?? { areaKm2: areaKm2(target.area) };
       rows.push({ name: target.name, stats, className: 'own' });
     }
-    const labels = ['Spielfeld', ...PANEL_METRICS.map(({ label }) => label)];
     $('comparison').replaceChildren(
       element(
         'thead',
@@ -128,7 +128,10 @@ export function createValues({ seasonStats, getTarget, onChange }) {
         element(
           'tr',
           {},
-          ...labels.map((label) => element('th', { scope: 'col', textContent: label })),
+          element('th', { scope: 'col', textContent: 'Spielfeld' }),
+          ...PANEL_METRICS.map((metric) =>
+            element('th', { scope: 'col' }, metric.label, ...metricInfo(metric)),
+          ),
         ),
       ),
       element('tbody', {}, ...rows.map(comparisonRow)),

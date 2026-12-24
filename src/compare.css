@@ -222,7 +222,7 @@ td small {
   z-index: 3;
   background: var(--raised);
 }
-#all thead button {
+#all thead [data-key] {
   width: 100%;
   padding: 9px 12px;
   border: 0;
@@ -231,7 +231,7 @@ td small {
   text-align: inherit;
   font-size: 14px;
 }
-#all thead [aria-sort] button {
+#all thead [aria-sort] [data-key] {
   color: var(--accent);
   font-weight: 600;
 }
@@ -240,6 +240,9 @@ td small {
 }
 #all thead [aria-sort='descending'] .label::after {
   content: ' ↓';
+}
+#all thead .metric-info {
+  margin: 0 5px 4px 0;
 }
 #all td {
   white-space: nowrap;
