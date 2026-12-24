@@ -224,7 +224,7 @@ i.line {
 #stats:empty {
   display: none;
 }
-#stats div {
+#stats > div {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 0 12px;

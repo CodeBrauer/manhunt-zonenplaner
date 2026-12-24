@@ -60,11 +60,13 @@ const populationStep = (v) => (v >= 1e6 ? 1e5 : 1e3);
 /**
  * All comparable values of a place. `better` says what the community likes for the game,
  * without it a value is neutral. `inPanel` values are shown next to the map. `step` is the rounding of the shown value.
+ * `info` is the short form of the explanations on the info page.
  */
 export const METRICS = [
   {
     key: 'areaKm2',
     label: 'Fläche',
+    info: 'Fläche innerhalb der Grenze. Ausgesparte Gebiete wie der Flughafen in Saigon zählen nicht mit.',
     inPanel: true,
     step: 1,
     value: (r) => r.areaKm2,
@@ -73,6 +75,7 @@ export const METRICS = [
   {
     key: 'roadKm',
     label: 'Straßen',
+    info: 'Alles von der Autobahn bis zur Wohnstraße. Bei getrennten Fahrbahnen zählen beide. Fußwege, Feldwege und Zufahrten zählen nicht.',
     inPanel: true,
     step: 10,
     value: (r) => r.roadKm,
@@ -81,6 +84,7 @@ export const METRICS = [
   {
     key: 'roadDensity',
     label: 'Straßendichte',
+    info: 'Straßenkilometer je Quadratkilometer. So lassen sich auch unterschiedlich große Gebiete vergleichen.',
     better: 'high',
     step: 0.1,
     value: (r) => r.roadKm / r.areaKm2,
@@ -89,6 +93,7 @@ export const METRICS = [
   {
     key: 'winding',
     label: 'Verwinkelung',
+    info: 'Misst, wie gleichmäßig sich die Straßen auf alle Himmelsrichtungen verteilen. 100 % heißt: keine bevorzugte Richtung. Ein niedriger Wert heißt: Schachbrettmuster.',
     inPanel: true,
     better: 'high',
     step: 1,
@@ -98,6 +103,7 @@ export const METRICS = [
   {
     key: 'waterShare',
     label: 'Wasseranteil',
+    info: 'Flüsse, Seen, Kanäle und Meer innerhalb der Grenze, ohne Schwimmbecken.',
     inPanel: true,
     step: 0.1,
     value: (r) => (r.waterKm2 / r.areaKm2) * 100,
@@ -106,6 +112,7 @@ export const METRICS = [
   {
     key: 'greenShare',
     label: 'Grünanteil',
+    info: 'Parks, Wald und Wiesen, ohne Äcker.',
     inPanel: true,
     better: 'high',
     step: 0.1,
@@ -115,6 +122,7 @@ export const METRICS = [
   {
     key: 'population',
     label: 'Einwohner',
+    info: 'Eine Schätzung von WorldPop für 2025, keine amtliche Einwohnerzahl. Einzelne Städte können deutlich danebenliegen.',
     inPanel: true,
     step: populationStep,
     value: (r) => r.population,
@@ -126,6 +134,7 @@ export const METRICS = [
   {
     key: 'density',
     label: 'Einwohner je km²',
+    info: 'Geschätzte Einwohner geteilt durch die ganze Fläche, also einschließlich Wasser und Grünflächen.',
     better: 'high',
     step: 100,
     value: (r) => r.population / r.areaKm2,
@@ -134,6 +143,7 @@ export const METRICS = [
   {
     key: 'stations',
     label: 'Bahn- und U-Bahn-Stationen',
+    info: 'Gleiche Namen im Umkreis von 500 m zählen als eine Station. Tram- und Bushaltestellen sind nicht dabei.',
     inPanel: true,
     better: 'high',
     step: 1,
@@ -143,6 +153,7 @@ export const METRICS = [
   {
     key: 'heightRange',
     label: 'Höhenunterschied',
+    info: 'Die Spanne, in der die mittleren 90 % der Fläche liegen. Einzelne Gipfel verzerren sie deshalb nicht.',
     inPanel: true,
     better: 'high',
     step: 1,
@@ -152,6 +163,7 @@ export const METRICS = [
   {
     key: 'slope',
     label: 'Mittlere Steigung',
+    info: 'Zeigt, wie hügelig es im Schnitt ist. Berechnet aus offenen Höhendaten.',
     better: 'high',
     step: 0.1,
     value: (r) => r.slope * 100,
@@ -160,6 +172,7 @@ export const METRICS = [
   {
     key: 'longestDay',
     label: 'Längster Tag',
+    info: 'Die Tageslänge zur Sommersonnenwende, berechnet aus dem Breitengrad.',
     better: 'high',
     step: 0.1,
     value: (r) => (r.latitude === undefined ? undefined : longestDayHours(r.latitude)),
@@ -168,6 +181,7 @@ export const METRICS = [
   {
     key: 'english',
     label: 'Englisch (Land)',
+    info: 'EF English Proficiency Index 2026. Der Wert gilt für das ganze Land, nicht für die einzelne Stadt.',
     better: 'high',
     step: 1,
     value: (r) => (r.english?.native ? NATIVE_ENGLISH : r.english?.score),
@@ -179,6 +193,7 @@ export const METRICS = [
   {
     key: 'crime',
     label: 'Crime Index',
+    info: 'Index von Numbeo, Stand 24.12.2026. Er beruht auf einer Umfrage unter Nutzern und ist keine Polizeistatistik.',
     better: 'low',
     step: 0.1,
     value: (r) => r.crime ?? undefined,

@@ -4,6 +4,7 @@ import { CIRCLE_KM2, GROUPS, METRICS, formatDifference, hasValue, toRecord } fro
 import { $, element, loadJson, seasonBadge } from './dom.js';
 import { boundsCenter, boundsOf, circle } from './geo.js';
 import { createFieldMap } from './map.js';
+import { metricInfo } from './metric-info.js';
 import { createCitySelect } from './select.js';
 
 const DATA_URL = `${import.meta.env.BASE_URL}data/`;
@@ -113,7 +114,7 @@ function renderDuel() {
         return element(
           'tr',
           {},
-          element('th', { scope: 'row', textContent: metric.label }),
+          element('th', { scope: 'row' }, metric.label, ...metricInfo(metric)),
           ...values.map((value, i) => duelCell(metric, value, values[1 - i])),
           element('td', {
             className: 'difference',
@@ -224,7 +225,7 @@ function sortBy(key) {
 
 const BETTER_LABELS = { high: 'mehr ist besser', low: 'weniger ist besser' };
 
-function headerCell(key, label, better) {
+function headerCell(key, label, better, info = []) {
   const button = element(
     'button',
     { type: 'button', onclick: () => sortBy(key) },
@@ -232,7 +233,7 @@ function headerCell(key, label, better) {
     ...(better ? [element('small', { textContent: BETTER_LABELS[better] })] : []),
   );
   button.dataset.key = key;
-  const cell = element('th', { scope: 'col' }, button);
+  const cell = element('th', { scope: 'col' }, button, ...info);
   if (sorting.key === key)
     cell.setAttribute('aria-sort', sorting.isDescending ? 'descending' : 'ascending');
   return cell;
@@ -288,7 +289,9 @@ function renderAll() {
         'tr',
         {},
         headerCell(NAME_COLUMN, 'Stadt'),
-        ...METRICS.map(({ key, label, better }) => headerCell(key, label, better)),
+        ...METRICS.map((metric) =>
+          headerCell(metric.key, metric.label, metric.better, metricInfo(metric)),
+        ),
       ),
     ),
     element('tbody', {}, ...rows.map(cityRow)),
