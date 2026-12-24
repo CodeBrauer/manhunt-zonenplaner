@@ -25,8 +25,8 @@ export const TRANSIT = {
 
 export const CONTACT_EMAIL = 'hello@codebrauer.com';
 export const REPO_URL = 'https://github.com/CodeBrauer/manhunt-zonenplaner';
-// TODO: set the link once the Reddit post is online. An empty link stays hidden.
-export const REPORT_URL = '';
+export const REPORT_URL =
+  'https://www.reddit.com/r/manhuntmedia/comments/1ysmu5t/ich_hab_eine_karte_erstellt_mit_der_ihr_die/';
 
 export const OWN_COLOR = '#e6007a';
 
