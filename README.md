@@ -117,8 +117,11 @@ address and checksum in `scripts/fetch-population.mjs`.
 ## Thanks
 
 A big thank you to **mindphlux** and the community for the complete New York map at
-[manhuntmap.at](https://manhuntmap.at/). Thanks also to the makers of the
-[Manhunt Tracker](https://manhunt-tracker.netlify.app/) for Bangkok and to
+[manhuntmap.at](https://manhuntmap.at/), presented [on Reddit](https://www.reddit.com/r/manhuntmedia/comments/1pe10fm/karte_der_spielerbewegungen_erstellt_per/)
+by [u/Pristine-Tonight-411](https://www.reddit.com/user/Pristine-Tonight-411/).
+
+Thanks also to [u/CheapJoey](https://www.reddit.com/user/CheapJoey/) for the
+[Manhunt Tracker](https://manhunt-tracker.netlify.app/) for Bangkok ([Reddit post](https://www.reddit.com/r/manhuntmedia/comments/1i16qxf/interaktiver_manhunt_location_tracker/)) and to
 [r/manhuntmedia](https://www.reddit.com/r/manhuntmedia/) for hints, cities and criteria.
 
 ## How this was made
